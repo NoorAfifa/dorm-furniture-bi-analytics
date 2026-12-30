@@ -1,0 +1,251 @@
+account_id,account_name,segment,city,zone_or_tier,account_size_tier,credit_terms_days,first_seen_date,acquisition_channel
+ACC-001,StudentVault Residency #1,PG / Hostel,Tumakuru,Tier-2 / Outstation,Small (10-30 beds),0,2025-05-15,Referral
+ACC-002,QuietCorner Coliving #2,PG / Hostel,Bengaluru,South Bengaluru,Small (10-30 beds),0,2024-11-19,WhatsApp Direct
+ACC-003,VedaTrust Clinic #3,Hospital,Belagavi,Tier-2 / Outstation,Enterprise (300+ beds),15,2024-11-05,Cold Outreach
+ACC-004,DeccanStay Lodge #4,Hotel,Bengaluru,East / Whitefield,Small (10-30 beds),15,2024-09-08,Cold Outreach
+ACC-005,ApexScholars College #5,College / University,Bengaluru,Electronic City,Large (101-300 beds),30,2024-01-30,IndiaMART
+ACC-006,CrestField Academy #6,College / University,Chennai,Tier-2 / Outstation,Enterprise (300+ beds),60,2025-05-27,Referral
+ACC-007,HopeValley Clinic #7,Hospital,Bengaluru,East / Whitefield,Enterprise (300+ beds),30,2024-04-14,Referral
+ACC-008,LifeBridge Clinic #8,Hospital,Bengaluru,South Bengaluru,Small (10-30 beds),45,2024-05-05,Google Search
+ACC-009,StudentVault Hostel #9,PG / Hostel,Bengaluru,South Bengaluru,Large (101-300 beds),7,2024-08-09,Google Search
+ACC-010,AmberLodge Suites #10,Hotel,Bengaluru,Electronic City,Medium (31-100 beds),15,2023-11-13,IndiaMART
+ACC-011,CrestHotel Suites #11,Hotel,Bengaluru,Electronic City,Large (101-300 beds),15,2023-09-16,Google Search
+ACC-012,TechBay Staff Housing #12,Corporate,Bengaluru,Electronic City,Large (101-300 beds),15,2023-08-28,WhatsApp Direct
+ACC-013,SouthernEdge Institute #13,College / University,Bengaluru,East / Whitefield,Large (101-300 beds),30,2024-04-19,IndiaMART
+ACC-014,VedaTrust Clinic #14,Hospital,Hosur,Tier-2 / Outstation,Large (101-300 beds),45,2023-08-14,IndiaMART
+ACC-015,CareWell Medical Centre #15,Hospital,Mysuru,Tier-2 / Outstation,Large (101-300 beds),45,2024-06-01,WhatsApp Direct
+ACC-016,SilverKey PG #16,PG / Hostel,Mysuru,Tier-2 / Outstation,Small (10-30 beds),0,2023-07-29,Instagram
+ACC-017,SilverKey PG #17,PG / Hostel,Bengaluru,East / Whitefield,Large (101-300 beds),7,2024-12-05,Cold Outreach
+ACC-018,HorizonSuites Suites #18,Hotel,Bengaluru,Koramangala / BTM,Small (10-30 beds),15,2025-03-21,WhatsApp Direct
+ACC-019,DeccanStay Inn #19,Hotel,Mangaluru,Tier-2 / Outstation,Medium (31-100 beds),30,2023-12-21,Google Search
+ACC-020,TrinityCare Clinic #20,Hospital,Mysuru,Tier-2 / Outstation,Enterprise (300+ beds),15,2024-11-25,Google Search
+ACC-021,MercyPulse Nursing Home #21,Hospital,Mysuru,Tier-2 / Outstation,Large (101-300 beds),15,2024-02-16,Google Search
+ACC-022,ApexScholars Institute #22,College / University,Bengaluru,Electronic City,Small (10-30 beds),60,2024-10-13,IndiaMART
+ACC-023,SunRay Nursing Home #23,Hospital,Hosur,Tier-2 / Outstation,Enterprise (300+ beds),45,2025-04-03,Referral
+ACC-024,PalmVista Residency #24,Hotel,Hosur,Tier-2 / Outstation,Large (101-300 beds),30,2025-06-23,Google Search
+ACC-025,VerandaInn Suites #25,Hotel,Mangaluru,Tier-2 / Outstation,Small (10-30 beds),15,2025-02-20,Instagram
+ACC-026,Pioneer Academy #26,College / University,Hubballi,Tier-2 / Outstation,Large (101-300 beds),30,2024-02-19,IndiaMART
+ACC-027,NexusInfra Corp Quarters #27,Corporate,Bengaluru,Electronic City,Small (10-30 beds),30,2024-01-15,Google Search
+ACC-028,Beacon Campus Hostels #28,College / University,Bengaluru,East / Whitefield,Large (101-300 beds),30,2025-01-28,Website Bulk Form
+ACC-029,ComfortHub Residency #29,PG / Hostel,Bengaluru,North / Yelahanka,Medium (31-100 beds),15,2023-11-06,Google Search
+ACC-030,SouthGrid Facility #30,Corporate,Belagavi,Tier-2 / Outstation,Medium (31-100 beds),30,2025-07-01,WhatsApp Direct
+ACC-031,TrinityCare Clinic #31,Hospital,Belagavi,Tier-2 / Outstation,Large (101-300 beds),15,2023-07-23,WhatsApp Direct
+ACC-032,QuietCorner Coliving #32,PG / Hostel,Bengaluru,East / Whitefield,Medium (31-100 beds),7,2024-09-03,Cold Outreach
+ACC-033,SouthernEdge Academy #33,College / University,Mysuru,Tier-2 / Outstation,Enterprise (300+ beds),60,2024-07-07,Cold Outreach
+ACC-034,TrinityCare Hospital #34,Hospital,Mangaluru,Tier-2 / Outstation,Small (10-30 beds),15,2023-10-14,WhatsApp Direct
+ACC-035,VedaTrust Hospital #35,Hospital,Mysuru,Tier-2 / Outstation,Enterprise (300+ beds),45,2025-03-23,Cold Outreach
+ACC-036,IndiCore Facility #36,Corporate,Bengaluru,North / Yelahanka,Large (101-300 beds),30,2025-04-14,Google Search
+ACC-037,VanguardWorks Facility #37,Corporate,Hubballi,Tier-2 / Outstation,Enterprise (300+ beds),15,2024-12-29,IndiaMART
+ACC-038,ComfortHub Coliving #38,PG / Hostel,Bengaluru,East / Whitefield,Small (10-30 beds),15,2025-01-21,WhatsApp Direct
+ACC-039,DeccanTech College #39,College / University,Bengaluru,South Bengaluru,Large (101-300 beds),45,2025-05-10,Referral
+ACC-040,CedarPark PG #40,PG / Hostel,Bengaluru,Koramangala / BTM,Medium (31-100 beds),7,2024-04-07,IndiaMART
+ACC-041,MetroHive Residency #41,PG / Hostel,Bengaluru,East / Whitefield,Large (101-300 beds),15,2025-04-21,WhatsApp Direct
+ACC-042,KaveriOps Facility #42,Corporate,Bengaluru,Central / Majestic,Small (10-30 beds),30,2024-03-10,Referral
+ACC-043,SouthGrid Staff Housing #43,Corporate,Bengaluru,North / Yelahanka,Medium (31-100 beds),30,2024-06-16,Google Search
+ACC-044,QuietCorner Coliving #44,PG / Hostel,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),0,2023-10-05,IndiaMART
+ACC-045,IndiCore Facility #45,Corporate,Mysuru,Tier-2 / Outstation,Small (10-30 beds),15,2024-12-07,Referral
+ACC-046,PrimeBeds Residency #46,PG / Hostel,Mysuru,Tier-2 / Outstation,Large (101-300 beds),7,2025-03-10,Website Bulk Form
+ACC-047,CedarPark PG #47,PG / Hostel,Bengaluru,Electronic City,Small (10-30 beds),0,2024-07-22,Website Bulk Form
+ACC-048,MercyPulse Hospital #48,Hospital,Bengaluru,South Bengaluru,Medium (31-100 beds),15,2025-07-25,Google Search
+ACC-049,HorizonEdu Institute #49,College / University,Bengaluru,North / Yelahanka,Enterprise (300+ beds),60,2025-05-03,Google Search
+ACC-050,QuietCorner Residency #50,PG / Hostel,Bengaluru,Koramangala / BTM,Medium (31-100 beds),0,2025-01-28,Google Search
+ACC-051,CedarPark Residency #51,PG / Hostel,Mysuru,Tier-2 / Outstation,Large (101-300 beds),7,2025-02-14,Website Bulk Form
+ACC-052,Skyline Hostel #52,PG / Hostel,Mangaluru,Tier-2 / Outstation,Small (10-30 beds),0,2024-04-19,Referral
+ACC-053,HorizonEdu Academy #53,College / University,Bengaluru,North / Yelahanka,Large (101-300 beds),60,2023-12-09,Website Bulk Form
+ACC-054,Vidyapeeth Institute #54,College / University,Chennai,Tier-2 / Outstation,Large (101-300 beds),45,2024-09-24,Website Bulk Form
+ACC-055,ArogyaLine Clinic #55,Hospital,Bengaluru,Koramangala / BTM,Small (10-30 beds),15,2025-06-09,Website Bulk Form
+ACC-056,CrownNest Lodge #56,Hotel,Mangaluru,Tier-2 / Outstation,Medium (31-100 beds),15,2024-12-24,Cold Outreach
+ACC-057,MercyPulse Hospital #57,Hospital,Hosur,Tier-2 / Outstation,Large (101-300 beds),15,2024-02-12,IndiaMART
+ACC-058,VerandaInn Residency #58,Hotel,Bengaluru,East / Whitefield,Medium (31-100 beds),30,2024-09-05,IndiaMART
+ACC-059,SouthernEdge Campus Hostels #59,College / University,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),60,2024-03-27,WhatsApp Direct
+ACC-060,HorizonEdu Campus Hostels #60,College / University,Bengaluru,Electronic City,Large (101-300 beds),60,2024-10-23,Instagram
+ACC-061,ComfortHub Residency #61,PG / Hostel,Bengaluru,Electronic City,Medium (31-100 beds),15,2024-05-07,Cold Outreach
+ACC-062,SaffronInn Suites #62,Hotel,Hosur,Tier-2 / Outstation,Medium (31-100 beds),30,2023-11-05,Cold Outreach
+ACC-063,GreenNest Coliving #63,PG / Hostel,Mangaluru,Tier-2 / Outstation,Small (10-30 beds),15,2024-04-30,Referral
+ACC-064,PrimeBeds Hostel #64,PG / Hostel,Hosur,Tier-2 / Outstation,Medium (31-100 beds),0,2024-07-25,WhatsApp Direct
+ACC-065,ApexScholars College #65,College / University,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),60,2025-04-28,IndiaMART
+ACC-066,CrownNest Suites #66,Hotel,Bengaluru,East / Whitefield,Medium (31-100 beds),15,2023-11-18,Google Search
+ACC-067,UrbanStay PG #67,PG / Hostel,Bengaluru,Electronic City,Small (10-30 beds),0,2024-06-10,Instagram
+ACC-068,QuietCorner PG #68,PG / Hostel,Chennai,Tier-2 / Outstation,Small (10-30 beds),0,2024-04-04,Google Search
+ACC-069,CivicSuites Suites #69,Hotel,Bengaluru,North / Yelahanka,Medium (31-100 beds),15,2024-11-02,Google Search
+ACC-070,BrightHome Hostel #70,PG / Hostel,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),0,2024-02-25,WhatsApp Direct
+ACC-071,HorizonEdu Institute #71,College / University,Bengaluru,South Bengaluru,Large (101-300 beds),45,2024-01-27,Instagram
+ACC-072,MapleLiving PG #72,PG / Hostel,Hosur,Tier-2 / Outstation,Medium (31-100 beds),0,2023-10-05,Cold Outreach
+ACC-073,CivicSuites Inn #73,Hotel,Bengaluru,South Bengaluru,Large (101-300 beds),15,2024-11-22,Google Search
+ACC-074,ApexScholars College #74,College / University,Bengaluru,Central / Majestic,Small (10-30 beds),45,2024-05-07,Referral
+ACC-075,ClearMed Hospital #75,Hospital,Bengaluru,Koramangala / BTM,Medium (31-100 beds),15,2025-04-20,Google Search
+ACC-076,IndiCore Facility #76,Corporate,Mangaluru,Tier-2 / Outstation,Small (10-30 beds),15,2024-07-06,Google Search
+ACC-077,MetroHive Residency #77,PG / Hostel,Hubballi,Tier-2 / Outstation,Large (101-300 beds),15,2025-04-08,Google Search
+ACC-078,PalmVista Suites #78,Hotel,Bengaluru,North / Yelahanka,Small (10-30 beds),15,2025-01-27,Instagram
+ACC-079,Vidyapeeth Institute #79,College / University,Hosur,Tier-2 / Outstation,Large (101-300 beds),60,2024-12-20,Referral
+ACC-080,HopeValley Clinic #80,Hospital,Hosur,Tier-2 / Outstation,Medium (31-100 beds),30,2025-01-22,WhatsApp Direct
+ACC-081,TrinityCare Nursing Home #81,Hospital,Bengaluru,Koramangala / BTM,Medium (31-100 beds),30,2024-02-27,Instagram
+ACC-082,NalandaPrep Campus Hostels #82,College / University,Belagavi,Tier-2 / Outstation,Large (101-300 beds),60,2024-10-05,WhatsApp Direct
+ACC-083,CareWell Clinic #83,Hospital,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),15,2025-01-17,WhatsApp Direct
+ACC-084,CedarPark Residency #84,PG / Hostel,Bengaluru,East / Whitefield,Medium (31-100 beds),0,2025-07-26,WhatsApp Direct
+ACC-085,ArogyaLine Nursing Home #85,Hospital,Chennai,Tier-2 / Outstation,Large (101-300 beds),15,2024-11-29,Website Bulk Form
+ACC-086,MapleLiving PG #86,PG / Hostel,Bengaluru,East / Whitefield,Small (10-30 beds),15,2025-05-14,Google Search
+ACC-087,GreenNest Hostel #87,PG / Hostel,Bengaluru,East / Whitefield,Medium (31-100 beds),7,2023-11-13,Referral
+ACC-088,NexGen Residency #88,PG / Hostel,Hubballi,Tier-2 / Outstation,Large (101-300 beds),15,2024-06-11,IndiaMART
+ACC-089,ComfortHub Coliving #89,PG / Hostel,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),0,2024-09-02,Google Search
+ACC-090,VanguardWorks Facility #90,Corporate,Belagavi,Tier-2 / Outstation,Medium (31-100 beds),15,2023-10-05,WhatsApp Direct
+ACC-091,CareWell Clinic #91,Hospital,Belagavi,Tier-2 / Outstation,Medium (31-100 beds),30,2025-06-18,Website Bulk Form
+ACC-092,DeccanTech Academy #92,College / University,Bengaluru,South Bengaluru,Medium (31-100 beds),30,2024-09-04,WhatsApp Direct
+ACC-093,Vidyapeeth College #93,College / University,Mysuru,Tier-2 / Outstation,Small (10-30 beds),30,2025-05-24,Instagram
+ACC-094,SouthGrid Staff Housing #94,Corporate,Mysuru,Tier-2 / Outstation,Large (101-300 beds),15,2025-01-05,Referral
+ACC-095,CareWell Hospital #95,Hospital,Bengaluru,Central / Majestic,Small (10-30 beds),45,2024-01-01,IndiaMART
+ACC-096,TechBay Facility #96,Corporate,Bengaluru,East / Whitefield,Medium (31-100 beds),30,2023-08-10,Google Search
+ACC-097,UrbanStay Residency #97,PG / Hostel,Bengaluru,East / Whitefield,Small (10-30 beds),15,2024-08-07,Google Search
+ACC-098,LifeBridge Clinic #98,Hospital,Bengaluru,East / Whitefield,Enterprise (300+ beds),45,2024-11-11,Referral
+ACC-099,LifeBridge Nursing Home #99,Hospital,Tumakuru,Tier-2 / Outstation,Large (101-300 beds),30,2023-12-09,Referral
+ACC-100,GreenNest Hostel #100,PG / Hostel,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),15,2024-03-13,Cold Outreach
+ACC-101,MetroBuild Staff Housing #101,Corporate,Bengaluru,Koramangala / BTM,Small (10-30 beds),15,2024-06-10,WhatsApp Direct
+ACC-102,CrownNest Residency #102,Hotel,Chennai,Tier-2 / Outstation,Medium (31-100 beds),15,2025-02-14,Website Bulk Form
+ACC-103,Oakwood Residency #103,PG / Hostel,Belagavi,Tier-2 / Outstation,Medium (31-100 beds),7,2024-02-27,Website Bulk Form
+ACC-104,NexGen PG #104,PG / Hostel,Mangaluru,Tier-2 / Outstation,Medium (31-100 beds),0,2024-05-09,Referral
+ACC-105,BrightHome Coliving #105,PG / Hostel,Chennai,Tier-2 / Outstation,Small (10-30 beds),0,2024-02-04,Referral
+ACC-106,SouthernEdge Campus Hostels #106,College / University,Bengaluru,Central / Majestic,Enterprise (300+ beds),60,2024-05-20,IndiaMART
+ACC-107,PalmVista Suites #107,Hotel,Hubballi,Tier-2 / Outstation,Large (101-300 beds),30,2023-07-07,Google Search
+ACC-108,QuietCorner Hostel #108,PG / Hostel,Bengaluru,East / Whitefield,Large (101-300 beds),7,2024-09-13,Google Search
+ACC-109,ComfortHub Residency #109,PG / Hostel,Bengaluru,Central / Majestic,Medium (31-100 beds),7,2025-01-14,WhatsApp Direct
+ACC-110,NexusInfra Staff Housing #110,Corporate,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),15,2024-01-21,Cold Outreach
+ACC-111,PrimeBeds PG #111,PG / Hostel,Bengaluru,Central / Majestic,Medium (31-100 beds),7,2024-02-17,Referral
+ACC-112,ClearMed Hospital #112,Hospital,Bengaluru,East / Whitefield,Enterprise (300+ beds),15,2024-05-26,Website Bulk Form
+ACC-113,SouthGrid Facility #113,Corporate,Bengaluru,South Bengaluru,Small (10-30 beds),30,2024-12-12,WhatsApp Direct
+ACC-114,SilverKey PG #114,PG / Hostel,Bengaluru,Koramangala / BTM,Medium (31-100 beds),7,2025-05-17,IndiaMART
+ACC-115,MetroHive PG #115,PG / Hostel,Bengaluru,Central / Majestic,Small (10-30 beds),0,2023-12-16,Instagram
+ACC-116,ArogyaLine Nursing Home #116,Hospital,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),15,2025-04-05,Website Bulk Form
+ACC-117,ComfortHub Residency #117,PG / Hostel,Bengaluru,South Bengaluru,Small (10-30 beds),7,2024-11-18,Website Bulk Form
+ACC-118,IndiCore Facility #118,Corporate,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),30,2023-10-20,Instagram
+ACC-119,AmberLodge Lodge #119,Hotel,Bengaluru,Koramangala / BTM,Enterprise (300+ beds),30,2024-08-01,WhatsApp Direct
+ACC-120,VerandaInn Suites #120,Hotel,Bengaluru,Electronic City,Small (10-30 beds),15,2024-03-25,IndiaMART
+ACC-121,CareWell Clinic #121,Hospital,Bengaluru,Central / Majestic,Large (101-300 beds),30,2024-04-05,Website Bulk Form
+ACC-122,ComfortHub Coliving #122,PG / Hostel,Bengaluru,Koramangala / BTM,Medium (31-100 beds),0,2023-08-25,Instagram
+ACC-123,MercyPulse Clinic #123,Hospital,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),45,2024-12-23,WhatsApp Direct
+ACC-124,GreenNest PG #124,PG / Hostel,Hosur,Tier-2 / Outstation,Large (101-300 beds),7,2024-02-18,Google Search
+ACC-125,KaveriOps Corp Quarters #125,Corporate,Hubballi,Tier-2 / Outstation,Large (101-300 beds),30,2024-06-27,WhatsApp Direct
+ACC-126,HopeValley Clinic #126,Hospital,Mangaluru,Tier-2 / Outstation,Enterprise (300+ beds),45,2023-10-18,WhatsApp Direct
+ACC-127,DeccanStay Suites #127,Hotel,Bengaluru,East / Whitefield,Small (10-30 beds),15,2024-03-07,Google Search
+ACC-128,TechBay Staff Housing #128,Corporate,Bengaluru,South Bengaluru,Medium (31-100 beds),30,2024-07-24,WhatsApp Direct
+ACC-129,SunRay Nursing Home #129,Hospital,Bengaluru,East / Whitefield,Medium (31-100 beds),30,2025-06-28,Instagram
+ACC-130,ComfortHub Hostel #130,PG / Hostel,Belagavi,Tier-2 / Outstation,Large (101-300 beds),7,2023-11-14,IndiaMART
+ACC-131,BrightHome Coliving #131,PG / Hostel,Hubballi,Tier-2 / Outstation,Small (10-30 beds),15,2024-04-14,Website Bulk Form
+ACC-132,CrestHotel Lodge #132,Hotel,Hubballi,Tier-2 / Outstation,Small (10-30 beds),30,2024-07-22,Google Search
+ACC-133,QuietCorner Residency #133,PG / Hostel,Bengaluru,South Bengaluru,Large (101-300 beds),15,2024-01-26,Website Bulk Form
+ACC-134,PrimeBeds Coliving #134,PG / Hostel,Bengaluru,Central / Majestic,Small (10-30 beds),15,2024-04-12,IndiaMART
+ACC-135,TrinityCare Clinic #135,Hospital,Tumakuru,Tier-2 / Outstation,Medium (31-100 beds),30,2024-04-15,Referral
+ACC-136,Pioneer Campus Hostels #136,College / University,Mangaluru,Tier-2 / Outstation,Enterprise (300+ beds),30,2023-10-08,WhatsApp Direct
+ACC-137,ClearMed Medical Centre #137,Hospital,Bengaluru,East / Whitefield,Medium (31-100 beds),30,2025-07-01,Google Search
+ACC-138,ApexScholars Academy #138,College / University,Bengaluru,Koramangala / BTM,Large (101-300 beds),60,2024-08-05,IndiaMART
+ACC-139,ArogyaLine Clinic #139,Hospital,Bengaluru,Central / Majestic,Large (101-300 beds),15,2025-05-01,Google Search
+ACC-140,Oakwood Residency #140,PG / Hostel,Bengaluru,Koramangala / BTM,Large (101-300 beds),15,2025-07-06,Google Search
+ACC-141,VedaTrust Nursing Home #141,Hospital,Bengaluru,South Bengaluru,Enterprise (300+ beds),15,2024-11-15,Cold Outreach
+ACC-142,MetroHive Residency #142,PG / Hostel,Hubballi,Tier-2 / Outstation,Small (10-30 beds),0,2025-02-18,WhatsApp Direct
+ACC-143,PrimeBeds Hostel #143,PG / Hostel,Bengaluru,East / Whitefield,Small (10-30 beds),15,2024-11-01,WhatsApp Direct
+ACC-144,QuietCorner Residency #144,PG / Hostel,Bengaluru,Electronic City,Large (101-300 beds),0,2025-05-01,WhatsApp Direct
+ACC-145,QuietCorner Coliving #145,PG / Hostel,Bengaluru,Koramangala / BTM,Large (101-300 beds),15,2023-11-17,Google Search
+ACC-146,HorizonEdu Campus Hostels #146,College / University,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),45,2025-02-19,Google Search
+ACC-147,CareWell Medical Centre #147,Hospital,Bengaluru,Koramangala / BTM,Large (101-300 beds),15,2025-06-11,WhatsApp Direct
+ACC-148,ApexScholars Campus Hostels #148,College / University,Bengaluru,East / Whitefield,Large (101-300 beds),45,2025-07-31,WhatsApp Direct
+ACC-149,PrimeBeds Residency #149,PG / Hostel,Bengaluru,Central / Majestic,Medium (31-100 beds),7,2025-06-19,WhatsApp Direct
+ACC-150,GreenNest Residency #150,PG / Hostel,Bengaluru,South Bengaluru,Small (10-30 beds),0,2024-09-06,Google Search
+ACC-151,NexGen Hostel #151,PG / Hostel,Mysuru,Tier-2 / Outstation,Small (10-30 beds),7,2025-05-13,Referral
+ACC-152,CrestField Institute #152,College / University,Bengaluru,Central / Majestic,Large (101-300 beds),60,2024-04-30,WhatsApp Direct
+ACC-153,TechBay Corp Quarters #153,Corporate,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),15,2024-04-23,Google Search
+ACC-154,PulseLogistics Corp Quarters #154,Corporate,Belagavi,Tier-2 / Outstation,Large (101-300 beds),30,2025-05-28,Cold Outreach
+ACC-155,ApexScholars Institute #155,College / University,Bengaluru,Koramangala / BTM,Enterprise (300+ beds),60,2024-11-17,Referral
+ACC-156,PalmVista Inn #156,Hotel,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),30,2024-12-10,IndiaMART
+ACC-157,Pioneer Institute #157,College / University,Bengaluru,East / Whitefield,Enterprise (300+ beds),60,2025-01-03,Referral
+ACC-158,DeccanStay Lodge #158,Hotel,Tumakuru,Tier-2 / Outstation,Small (10-30 beds),30,2024-03-11,Google Search
+ACC-159,ArogyaLine Medical Centre #159,Hospital,Hubballi,Tier-2 / Outstation,Enterprise (300+ beds),30,2025-05-05,WhatsApp Direct
+ACC-160,GreenNest PG #160,PG / Hostel,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),15,2024-09-25,Website Bulk Form
+ACC-161,GreenNest Coliving #161,PG / Hostel,Chennai,Tier-2 / Outstation,Large (101-300 beds),7,2024-06-02,IndiaMART
+ACC-162,NexGen Coliving #162,PG / Hostel,Bengaluru,South Bengaluru,Small (10-30 beds),7,2025-05-09,Referral
+ACC-163,GreenNest Hostel #163,PG / Hostel,Bengaluru,Central / Majestic,Large (101-300 beds),7,2024-10-06,Website Bulk Form
+ACC-164,PalmVista Suites #164,Hotel,Bengaluru,East / Whitefield,Small (10-30 beds),30,2025-06-13,Website Bulk Form
+ACC-165,IndiCore Facility #165,Corporate,Mysuru,Tier-2 / Outstation,Enterprise (300+ beds),15,2025-02-17,Cold Outreach
+ACC-166,NexGen Residency #166,PG / Hostel,Bengaluru,Central / Majestic,Medium (31-100 beds),15,2024-03-02,IndiaMART
+ACC-167,AmberLodge Lodge #167,Hotel,Bengaluru,Koramangala / BTM,Medium (31-100 beds),30,2024-04-03,WhatsApp Direct
+ACC-168,NexGen Residency #168,PG / Hostel,Bengaluru,South Bengaluru,Medium (31-100 beds),15,2024-12-09,WhatsApp Direct
+ACC-169,SaffronInn Residency #169,Hotel,Bengaluru,North / Yelahanka,Medium (31-100 beds),15,2025-03-15,Website Bulk Form
+ACC-170,HorizonEdu Academy #170,College / University,Hosur,Tier-2 / Outstation,Large (101-300 beds),45,2023-07-25,Google Search
+ACC-171,PrimeBeds PG #171,PG / Hostel,Belagavi,Tier-2 / Outstation,Medium (31-100 beds),0,2023-09-24,IndiaMART
+ACC-172,StudentVault PG #172,PG / Hostel,Mysuru,Tier-2 / Outstation,Large (101-300 beds),15,2025-05-03,IndiaMART
+ACC-173,SilverKey Residency #173,PG / Hostel,Hosur,Tier-2 / Outstation,Large (101-300 beds),7,2024-01-31,Referral
+ACC-174,QuietCorner Residency #174,PG / Hostel,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),0,2024-10-26,WhatsApp Direct
+ACC-175,LifeBridge Medical Centre #175,Hospital,Bengaluru,Koramangala / BTM,Small (10-30 beds),15,2024-04-23,Instagram
+ACC-176,CrestField College #176,College / University,Bengaluru,Koramangala / BTM,Large (101-300 beds),60,2024-01-01,WhatsApp Direct
+ACC-177,PrimeBeds Coliving #177,PG / Hostel,Mysuru,Tier-2 / Outstation,Large (101-300 beds),7,2024-03-20,Website Bulk Form
+ACC-178,QuietCorner PG #178,PG / Hostel,Bengaluru,North / Yelahanka,Large (101-300 beds),0,2024-04-03,Google Search
+ACC-179,MercyPulse Medical Centre #179,Hospital,Bengaluru,East / Whitefield,Small (10-30 beds),15,2025-03-09,Cold Outreach
+ACC-180,GreenNest PG #180,PG / Hostel,Bengaluru,Central / Majestic,Medium (31-100 beds),7,2025-04-06,Instagram
+ACC-181,ComfortHub Residency #181,PG / Hostel,Hubballi,Tier-2 / Outstation,Small (10-30 beds),15,2025-06-21,IndiaMART
+ACC-182,SilverKey Coliving #182,PG / Hostel,Belagavi,Tier-2 / Outstation,Large (101-300 beds),0,2023-09-14,Google Search
+ACC-183,HopeValley Medical Centre #183,Hospital,Bengaluru,Koramangala / BTM,Enterprise (300+ beds),30,2024-09-13,WhatsApp Direct
+ACC-184,AmberLodge Lodge #184,Hotel,Bengaluru,North / Yelahanka,Medium (31-100 beds),15,2024-06-29,Referral
+ACC-185,Pioneer Campus Hostels #185,College / University,Bengaluru,Electronic City,Large (101-300 beds),60,2025-04-18,Referral
+ACC-186,SilverKey PG #186,PG / Hostel,Bengaluru,Electronic City,Medium (31-100 beds),7,2025-05-27,Website Bulk Form
+ACC-187,ArogyaLine Medical Centre #187,Hospital,Mysuru,Tier-2 / Outstation,Large (101-300 beds),45,2023-10-12,Cold Outreach
+ACC-188,UrbanStay Residency #188,PG / Hostel,Bengaluru,North / Yelahanka,Medium (31-100 beds),0,2025-01-10,Website Bulk Form
+ACC-189,PulseLogistics Staff Housing #189,Corporate,Bengaluru,South Bengaluru,Large (101-300 beds),15,2024-07-21,Cold Outreach
+ACC-190,QuietCorner Coliving #190,PG / Hostel,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),15,2023-11-21,Instagram
+ACC-191,CrestHotel Residency #191,Hotel,Bengaluru,Koramangala / BTM,Medium (31-100 beds),15,2025-05-23,Google Search
+ACC-192,Beacon Campus Hostels #192,College / University,Hubballi,Tier-2 / Outstation,Large (101-300 beds),30,2024-12-14,Website Bulk Form
+ACC-193,SouthernEdge Institute #193,College / University,Bengaluru,South Bengaluru,Enterprise (300+ beds),45,2024-03-22,Google Search
+ACC-194,BrightHome Residency #194,PG / Hostel,Hubballi,Tier-2 / Outstation,Small (10-30 beds),7,2024-09-16,WhatsApp Direct
+ACC-195,TrinityCare Hospital #195,Hospital,Belagavi,Tier-2 / Outstation,Large (101-300 beds),30,2024-05-25,Google Search
+ACC-196,Vidyapeeth Academy #196,College / University,Bengaluru,East / Whitefield,Enterprise (300+ beds),30,2024-01-15,Referral
+ACC-197,QuietCorner Residency #197,PG / Hostel,Hubballi,Tier-2 / Outstation,Small (10-30 beds),15,2025-04-18,Google Search
+ACC-198,CedarPark Coliving #198,PG / Hostel,Bengaluru,East / Whitefield,Large (101-300 beds),7,2025-07-12,Google Search
+ACC-199,DeccanStay Lodge #199,Hotel,Tumakuru,Tier-2 / Outstation,Small (10-30 beds),15,2024-10-04,Google Search
+ACC-200,UrbanStay Residency #200,PG / Hostel,Hosur,Tier-2 / Outstation,Medium (31-100 beds),7,2025-02-07,Instagram
+ACC-201,SouthernEdge Institute #201,College / University,Bengaluru,Electronic City,Large (101-300 beds),45,2025-01-27,Referral
+ACC-202,GreenNest Hostel #202,PG / Hostel,Mysuru,Tier-2 / Outstation,Small (10-30 beds),15,2024-02-13,Cold Outreach
+ACC-203,IndiCore Corp Quarters #203,Corporate,Bengaluru,East / Whitefield,Small (10-30 beds),30,2024-08-30,Referral
+ACC-204,ApexScholars Academy #204,College / University,Chennai,Tier-2 / Outstation,Medium (31-100 beds),60,2024-03-20,Cold Outreach
+ACC-205,MetroHive Hostel #205,PG / Hostel,Hosur,Tier-2 / Outstation,Medium (31-100 beds),7,2024-11-24,WhatsApp Direct
+ACC-206,QuietCorner Hostel #206,PG / Hostel,Bengaluru,Electronic City,Small (10-30 beds),0,2024-05-16,Google Search
+ACC-207,Skyline Coliving #207,PG / Hostel,Mangaluru,Tier-2 / Outstation,Small (10-30 beds),7,2023-12-17,Referral
+ACC-208,ApexScholars Institute #208,College / University,Hubballi,Tier-2 / Outstation,Large (101-300 beds),45,2023-12-17,Google Search
+ACC-209,TechBay Corp Quarters #209,Corporate,Belagavi,Tier-2 / Outstation,Medium (31-100 beds),30,2024-03-05,Google Search
+ACC-210,ApexScholars College #210,College / University,Tumakuru,Tier-2 / Outstation,Large (101-300 beds),30,2023-08-19,WhatsApp Direct
+ACC-211,GreenNest Coliving #211,PG / Hostel,Mangaluru,Tier-2 / Outstation,Medium (31-100 beds),0,2023-09-30,Referral
+ACC-212,KaveriOps Facility #212,Corporate,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),30,2025-07-11,IndiaMART
+ACC-213,CedarPark Hostel #213,PG / Hostel,Tumakuru,Tier-2 / Outstation,Small (10-30 beds),15,2025-07-08,WhatsApp Direct
+ACC-214,SaffronInn Suites #214,Hotel,Bengaluru,Koramangala / BTM,Medium (31-100 beds),30,2025-04-18,Instagram
+ACC-215,KaveriOps Facility #215,Corporate,Mysuru,Tier-2 / Outstation,Large (101-300 beds),30,2024-05-31,Cold Outreach
+ACC-216,BrightHome Residency #216,PG / Hostel,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),7,2023-09-28,Website Bulk Form
+ACC-217,PrimeBeds Hostel #217,PG / Hostel,Bengaluru,North / Yelahanka,Medium (31-100 beds),0,2024-06-15,Website Bulk Form
+ACC-218,HorizonEdu Campus Hostels #218,College / University,Bengaluru,Koramangala / BTM,Large (101-300 beds),30,2024-11-02,IndiaMART
+ACC-219,NexusInfra Staff Housing #219,Corporate,Mysuru,Tier-2 / Outstation,Small (10-30 beds),15,2025-02-15,Cold Outreach
+ACC-220,Beacon College #220,College / University,Hubballi,Tier-2 / Outstation,Medium (31-100 beds),30,2024-11-27,Website Bulk Form
+ACC-221,Skyline PG #221,PG / Hostel,Bengaluru,Electronic City,Small (10-30 beds),7,2024-05-25,IndiaMART
+ACC-222,MapleLiving Coliving #222,PG / Hostel,Chennai,Tier-2 / Outstation,Medium (31-100 beds),0,2024-11-23,WhatsApp Direct
+ACC-223,MetroBuild Staff Housing #223,Corporate,Bengaluru,East / Whitefield,Medium (31-100 beds),30,2025-03-15,WhatsApp Direct
+ACC-224,ClearMed Nursing Home #224,Hospital,Bengaluru,Central / Majestic,Large (101-300 beds),30,2024-12-03,WhatsApp Direct
+ACC-225,Beacon College #225,College / University,Belagavi,Tier-2 / Outstation,Large (101-300 beds),30,2024-11-17,Referral
+ACC-226,VedaTrust Clinic #226,Hospital,Tumakuru,Tier-2 / Outstation,Enterprise (300+ beds),30,2024-08-21,Website Bulk Form
+ACC-227,UrbanStay PG #227,PG / Hostel,Bengaluru,Koramangala / BTM,Medium (31-100 beds),7,2024-06-13,WhatsApp Direct
+ACC-228,SilverKey Residency #228,PG / Hostel,Mangaluru,Tier-2 / Outstation,Small (10-30 beds),0,2025-03-14,Google Search
+ACC-229,DeccanStay Residency #229,Hotel,Mysuru,Tier-2 / Outstation,Small (10-30 beds),30,2024-06-01,Referral
+ACC-230,VerandaInn Residency #230,Hotel,Bengaluru,Electronic City,Large (101-300 beds),15,2024-12-19,IndiaMART
+ACC-231,Beacon Institute #231,College / University,Bengaluru,South Bengaluru,Enterprise (300+ beds),30,2025-06-04,Referral
+ACC-232,CedarPark Coliving #232,PG / Hostel,Chennai,Tier-2 / Outstation,Medium (31-100 beds),0,2023-11-16,IndiaMART
+ACC-233,SouthernEdge Campus Hostels #233,College / University,Mangaluru,Tier-2 / Outstation,Large (101-300 beds),45,2025-07-18,Website Bulk Form
+ACC-234,GreenNest Hostel #234,PG / Hostel,Bengaluru,North / Yelahanka,Medium (31-100 beds),0,2024-07-05,WhatsApp Direct
+ACC-235,HopeValley Nursing Home #235,Hospital,Bengaluru,Koramangala / BTM,Large (101-300 beds),30,2024-12-20,WhatsApp Direct
+ACC-236,ComfortHub Residency #236,PG / Hostel,Bengaluru,Electronic City,Small (10-30 beds),7,2024-02-13,Google Search
+ACC-237,MetroBuild Facility #237,Corporate,Bengaluru,North / Yelahanka,Medium (31-100 beds),15,2025-03-02,WhatsApp Direct
+ACC-238,StudentVault Residency #238,PG / Hostel,Bengaluru,East / Whitefield,Large (101-300 beds),15,2025-03-19,Google Search
+ACC-239,PalmVista Suites #239,Hotel,Hosur,Tier-2 / Outstation,Small (10-30 beds),15,2025-03-19,Google Search
+ACC-240,CrestHotel Suites #240,Hotel,Bengaluru,Central / Majestic,Enterprise (300+ beds),30,2023-08-22,Google Search
+ACC-241,NexGen Residency #241,PG / Hostel,Bengaluru,South Bengaluru,Medium (31-100 beds),15,2024-08-09,Google Search
+ACC-242,CrownNest Suites #242,Hotel,Bengaluru,Central / Majestic,Large (101-300 beds),15,2024-11-28,Referral
+ACC-243,CrownNest Residency #243,Hotel,Bengaluru,Electronic City,Large (101-300 beds),30,2024-04-05,WhatsApp Direct
+ACC-244,ComfortHub Hostel #244,PG / Hostel,Hubballi,Tier-2 / Outstation,Small (10-30 beds),0,2024-08-17,WhatsApp Direct
+ACC-245,HorizonEdu Institute #245,College / University,Mysuru,Tier-2 / Outstation,Medium (31-100 beds),30,2024-10-26,IndiaMART
+ACC-246,VanguardWorks Staff Housing #246,Corporate,Bengaluru,Electronic City,Medium (31-100 beds),30,2024-02-17,Google Search
+ACC-247,ComfortHub Residency #247,PG / Hostel,Mysuru,Tier-2 / Outstation,Small (10-30 beds),7,2023-11-15,WhatsApp Direct
+ACC-248,UrbanStay Residency #248,PG / Hostel,Mysuru,Tier-2 / Outstation,Small (10-30 beds),7,2024-10-29,Google Search
+ACC-249,NexGen Coliving #249,PG / Hostel,Bengaluru,Central / Majestic,Medium (31-100 beds),7,2024-10-12,Website Bulk Form
+ACC-250,Vidyapeeth College #250,College / University,Bengaluru,Koramangala / BTM,Enterprise (300+ beds),45,2025-03-14,WhatsApp Direct

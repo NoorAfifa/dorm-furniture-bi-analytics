@@ -1,0 +1,23 @@
+sku_id,product_name,category,supply_type,std_unit_price_inr,std_unit_cost_inr,steel_weight_kg,std_moq,std_factory_hours_per_unit,hsn_gst_rate_pct,warranty_months
+SKU-COT-01,Single Square-Tube Iron Cot (6x3 ft),Iron Cots,Manufactured,4800,3150,26,10,2.6,18,36
+SKU-COT-02,Heavy-Duty Steel Hostel Cot (6.25x3 ft),Steel Cots,Manufactured,5400,3550,30,10,3,18,36
+SKU-COT-03,Folding Steel Emergency Cot,Steel Cots,Manufactured,4200,2800,21,15,2.4,18,24
+SKU-COT-04,Hotel Upholstered Iron Platform Cot,Custom Iron Furniture,Manufactured,11500,7400,34,5,5.2,18,36
+SKU-COT-05,Wood-Finish Panel Metal Cot (Single),Iron Cots,Manufactured,6800,4550,28,8,3.6,18,36
+SKU-BNK-01,2-Tier Standard Hostel Bunk Bed,Bunker Beds,Manufactured,9600,6300,52,8,5.4,18,36
+SKU-BNK-02,3-Tier High-Density PG Bunk Bed,Bunker Beds,Manufactured,14200,9200,76,5,7.8,18,36
+SKU-BNK-03,2-Tier Bunk Bed w/ Lockable Under-Storage,Bunker Beds,Manufactured,13800,9050,68,5,7.2,18,36
+SKU-HSP-01,Fixed Tubular Hospital Ward Bed,Hospital Beds,Manufactured,8900,5950,44,5,4.8,12,24
+SKU-HSP-02,Two-Crank Manual Fowler Hospital Bed,Hospital Beds,Manufactured,15600,10600,60,4,6.8,12,24
+SKU-HSP-03,ICU Semi-Electric Hospital Bed Frame,Hospital Beds,Manufactured,29500,20500,72,2,9.2,12,24
+SKU-ALM-01,Single-Door Iron Almirah (Wood Finish),Iron Almirahs,Manufactured,7600,4950,42,6,4.4,18,36
+SKU-ALM-02,2-Compartment Sharing Iron Almirah,Iron Almirahs,Manufactured,10400,6800,58,6,5.8,18,36
+SKU-ALM-03,4-Compartment (2x2) Hostel Locker Almirah,Iron Almirahs,Manufactured,12800,8350,66,5,6.9,18,36
+SKU-STR-01,6-Door Steel Institutional Staff Locker,Steel Storage Furniture,Manufactured,13500,8900,64,4,6.6,18,36
+SKU-STR-02,Heavy-Duty Slotted Angle Storage Rack,Steel Storage Furniture,Manufactured,5900,3850,36,10,3.1,18,36
+SKU-CST-01,Custom Steel Study Table + Chair Set,Custom Iron Furniture,Manufactured,4600,3050,20,15,2.9,18,24
+SKU-CST-02,Custom Hostel Dining Bench (6-Seater),Custom Iron Furniture,Manufactured,8400,5500,40,4,4.6,18,36
+SKU-MAT-01,Standard High-Density Foam Mattress (6x3),Mattresses,Resold,2600,2140,0,10,0,18,12
+SKU-MAT-02,Coir + Foam Mix Institutional Mattress (6x3),Mattresses,Resold,3200,2660,0,10,0,18,12
+SKU-MAT-03,Waterproof Hospital Rexine Mattress,Mattresses,Resold,3800,3190,0,5,0,18,12
+SKU-PIL-01,Institutional Microfiber Pillow (Pack of 2),Pillows,Resold,520,425,0,20,0,12,6

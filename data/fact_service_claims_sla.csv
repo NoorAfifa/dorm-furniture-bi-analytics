@@ -1,0 +1,505 @@
+ticket_id,order_id,account_id,sku_id,opened_date,closed_date,ticket_status,ageing_days,sla_target_days,sla_status,root_cause_category,severity,assigned_team,claim_dispute_amount_inr,resolution_cost_inr,first_contact_resolution_flag,escalation_count,csat_score_1to5,outreach_touches
+TKT-00001,ORD-00001,ACC-129,SKU-MAT-03,2025-11-17,2025-12-20,Closed,33,30,Breached,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,5810.16,1633.40,0,2,2,10
+TKT-00002,ORD-00002,ACC-185,SKU-COT-02,2025-04-13,2025-04-23,Closed,10,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,29054.15,21044.06,0,0,4,3
+TKT-00003,ORD-00003,ACC-175,SKU-HSP-01,2025-02-26,2025-03-18,Closed,20,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,2493.97,1418.39,0,1,4,6
+TKT-00004,ORD-00005,ACC-016,SKU-MAT-02,2025-03-02,2025-03-16,Closed,14,30,Met,Documentation / Warranty Letter Delay,Medium,Accounts & Compliance,1068.78,502.46,0,0,4,4
+TKT-00005,ORD-00006,ACC-175,SKU-STR-01,2025-08-02,2025-08-22,Closed,20,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,25004.88,20546.61,0,1,3,6
+TKT-00006,ORD-00007,ACC-136,SKU-CST-02,2024-08-31,2024-09-10,Closed,10,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,55319.88,15601.74,0,0,4,3
+TKT-00007,ORD-00009,ACC-109,SKU-BNK-01,2024-06-09,2024-06-29,Closed,20,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,3711.89,2101.36,0,2,4,7
+TKT-00008,ORD-00010,ACC-070,SKU-BNK-02,2024-08-25,2024-09-16,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,78537.25,50582.68,0,1,3,6
+TKT-00009,ORD-00012,ACC-033,SKU-BNK-02,2025-08-05,2025-08-19,Closed,14,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,131458.31,72310.36,0,0,4,4
+TKT-00010,ORD-00018,ACC-096,SKU-STR-01,2024-04-29,2024-05-20,Closed,21,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,9360.70,5260.17,0,2,4,7
+TKT-00011,ORD-00021,ACC-169,SKU-MAT-02,2025-07-30,2025-08-20,Closed,21,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,1024.28,771.84,0,1,3,6
+TKT-00012,ORD-00022,ACC-242,SKU-COT-05,2024-05-27,2024-06-09,Closed,13,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,19552.95,16611.39,0,0,4,3
+TKT-00013,ORD-00026,ACC-192,SKU-COT-02,2025-07-26,2025-08-10,Closed,15,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,19534.48,15876.73,0,2,4,6
+TKT-00014,ORD-00036,ACC-045,SKU-CST-01,2025-09-15,2025-09-20,Closed,5,30,Met,Documentation / Warranty Letter Delay,Medium,Accounts & Compliance,3027.82,1640.90,0,0,5,2
+TKT-00015,ORD-00037,ACC-176,SKU-COT-02,2025-07-10,2025-07-17,Closed,7,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,13930.86,7809.90,0,0,5,2
+TKT-00016,ORD-00039,ACC-199,SKU-COT-04,2024-07-12,2024-07-20,Closed,8,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,4064.70,2028.20,0,0,4,2
+TKT-00017,ORD-00040,ACC-057,SKU-HSP-02,2025-08-23,2025-09-20,Closed,28,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,8904.76,2584.82,0,2,2,9
+TKT-00018,ORD-00041,ACC-134,SKU-MAT-02,2025-07-20,2025-07-26,Closed,6,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,790.23,398.90,0,0,4,2
+TKT-00019,ORD-00042,ACC-083,SKU-HSP-01,2026-01-22,2026-02-13,Closed,22,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,2209.72,751.14,0,0,4,5
+TKT-00020,ORD-00044,ACC-122,SKU-COT-02,2024-09-18,2024-09-29,Closed,11,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,9117.22,7667.09,0,0,5,3
+TKT-00021,ORD-00045,ACC-123,SKU-MAT-03,2025-07-17,2025-08-12,Closed,26,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,3977.58,2549.07,0,3,3,9
+TKT-00022,ORD-00046,ACC-060,SKU-MAT-01,2024-07-05,2024-07-26,Closed,21,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,3291.54,916.64,0,1,3,6
+TKT-00023,ORD-00047,ACC-167,SKU-PIL-01,2025-09-30,2025-10-19,Closed,19,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,741.84,487.52,0,0,3,5
+TKT-00024,ORD-00050,ACC-192,SKU-CST-01,2024-06-21,2024-07-19,Closed,28,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,12176.01,8487.59,0,3,4,10
+TKT-00025,ORD-00051,ACC-152,SKU-BNK-02,2024-09-26,2024-10-22,Closed,26,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,21430.09,10333.61,0,2,4,8
+TKT-00026,ORD-00053,ACC-158,SKU-PIL-01,2024-12-17,2025-01-02,Closed,16,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,133.99,113.85,0,1,4,5
+TKT-00027,ORD-00055,ACC-214,SKU-MAT-02,2025-10-11,2025-10-25,Closed,14,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,2818.24,1409.41,0,0,3,4
+TKT-00028,ORD-00058,ACC-206,SKU-MAT-01,2025-07-02,2025-07-23,Closed,21,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,479.14,297.97,0,2,4,7
+TKT-00029,ORD-00060,ACC-245,SKU-BNK-02,2025-09-29,2025-10-13,Closed,14,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,65315.96,22644.18,0,0,4,4
+TKT-00030,ORD-00063,ACC-096,SKU-STR-01,2024-06-23,2024-07-09,Closed,16,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,4105.46,1235.93,0,2,4,6
+TKT-00031,ORD-00064,ACC-227,SKU-BNK-03,2024-09-16,2024-09-20,Closed,4,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,4443.44,3694.38,1,0,4,1
+TKT-00032,ORD-00066,ACC-116,SKU-PIL-01,2025-08-16,2025-09-02,Closed,17,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,625.97,355.33,0,1,4,5
+TKT-00033,ORD-00074,ACC-059,SKU-COT-02,2025-10-13,2025-10-28,Closed,15,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,11798.89,4426.78,0,1,4,5
+TKT-00034,ORD-00075,ACC-040,SKU-COT-01,2024-06-15,2024-06-27,Closed,12,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,2708.98,1731.62,0,0,5,3
+TKT-00035,ORD-00076,ACC-215,SKU-COT-03,2024-06-26,2024-07-03,Closed,7,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,9755.37,5404.85,0,0,5,2
+TKT-00036,ORD-00078,ACC-168,SKU-MAT-01,2025-08-15,2025-09-25,Closed,41,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,3888.10,1129.75,0,3,1,13
+TKT-00037,ORD-00079,ACC-169,SKU-COT-05,2024-10-11,2024-10-15,Closed,4,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,6180.35,4731.80,1,0,4,1
+TKT-00038,ORD-00080,ACC-049,SKU-COT-02,2024-08-23,2024-09-14,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,28387.02,21027.80,0,2,4,7
+TKT-00039,ORD-00084,ACC-218,SKU-MAT-01,2025-09-24,2025-10-20,Closed,26,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,10427.91,7448.59,0,3,3,9
+TKT-00040,ORD-00085,ACC-139,SKU-HSP-03,2025-11-09,2025-11-19,Closed,10,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,47032.35,34804.98,0,0,4,3
+TKT-00041,ORD-00087,ACC-069,SKU-STR-02,2024-07-27,2024-08-24,Closed,28,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,3187.56,2147.54,0,4,3,11
+TKT-00042,ORD-00088,ACC-028,SKU-BNK-02,2024-10-06,2024-11-08,Closed,33,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,79750.56,28593.11,0,2,1,10
+TKT-00043,ORD-00091,ACC-168,SKU-ALM-02,2024-03-31,2024-04-26,Closed,26,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,16952.79,12186.87,0,3,2,9
+TKT-00044,ORD-00099,ACC-052,SKU-ALM-03,2025-08-10,2025-08-31,Closed,21,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,1917.50,1414.43,0,2,4,7
+TKT-00045,ORD-00101,ACC-039,SKU-CST-02,2025-04-13,2025-05-17,Closed,34,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,110326.38,93767.16,0,4,3,12
+TKT-00046,ORD-00103,ACC-008,SKU-HSP-02,2025-03-22,2025-04-09,Closed,18,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,14475.00,7587.44,0,2,3,6
+TKT-00047,ORD-00104,ACC-024,SKU-COT-04,2025-05-08,2025-05-27,Closed,19,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,12317.21,9411.62,0,0,4,5
+TKT-00048,ORD-00106,ACC-150,SKU-ALM-03,2024-05-18,2024-05-26,Closed,8,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,9397.82,5160.91,0,0,4,2
+TKT-00049,ORD-00107,ACC-059,SKU-COT-02,2024-11-11,2024-12-15,Closed,34,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,31136.70,9170.59,0,4,2,12
+TKT-00050,ORD-00108,ACC-061,SKU-COT-02,2025-07-18,2025-07-27,Closed,9,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,6398.12,3072.45,0,0,5,2
+TKT-00051,ORD-00109,ACC-006,SKU-BNK-02,2024-08-30,2024-09-10,Closed,11,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,301866.33,136107.52,0,0,5,3
+TKT-00052,ORD-00111,ACC-223,SKU-COT-03,2025-10-25,2025-11-08,Closed,14,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,6800.62,2083.01,0,0,3,4
+TKT-00053,ORD-00112,ACC-139,SKU-HSP-02,2025-09-16,2025-09-22,Closed,6,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,20878.77,14740.84,0,0,5,2
+TKT-00054,ORD-00114,ACC-250,SKU-CST-01,2025-09-16,2025-09-30,Closed,14,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,3558.10,3014.79,0,0,3,4
+TKT-00055,ORD-00115,ACC-204,SKU-CST-01,2026-01-09,,Open,1,30,Within SLA,Weld Joint / Stability Defect,High,Factory Quality Control,14337.68,0,1,0,,1
+TKT-00056,ORD-00116,ACC-165,SKU-COT-03,2024-08-07,2024-09-10,Closed,34,30,Breached,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,52506.89,39370.47,0,2,2,10
+TKT-00057,ORD-00119,ACC-164,SKU-MAT-02,2024-05-24,2024-06-30,Closed,37,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,1559.10,1076.37,0,4,3,13
+TKT-00058,ORD-00124,ACC-176,SKU-MAT-01,2025-11-15,2025-11-22,Closed,7,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,5505.74,1875.41,0,0,5,2
+TKT-00059,ORD-00128,ACC-020,SKU-HSP-02,2024-07-19,2024-07-25,Closed,6,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,39512.71,13115.66,0,0,4,2
+TKT-00060,ORD-00130,ACC-183,SKU-HSP-03,2025-06-21,2025-07-25,Closed,34,30,Breached,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,334489.53,134740.44,0,3,2,11
+TKT-00061,ORD-00131,ACC-123,SKU-MAT-03,2024-09-08,2024-09-20,Closed,12,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,3218.47,1711.91,0,0,4,3
+TKT-00062,ORD-00132,ACC-105,SKU-BNK-02,2024-07-05,2024-08-11,Closed,37,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,8878.35,3953.81,0,3,2,12
+TKT-00063,ORD-00134,ACC-026,SKU-CST-01,2025-05-05,2025-05-10,Closed,5,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,5328.96,2242.59,0,0,5,2
+TKT-00064,ORD-00135,ACC-067,SKU-COT-01,2024-03-01,2024-04-06,Closed,36,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,12089.14,7477.47,0,3,1,11
+TKT-00065,ORD-00137,ACC-100,SKU-COT-02,2025-08-10,2025-08-28,Closed,18,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,12852.23,5800.97,0,1,4,5
+TKT-00066,ORD-00141,ACC-179,SKU-STR-01,2025-08-06,2025-08-23,Closed,17,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,8381.20,6559.30,0,2,4,6
+TKT-00067,ORD-00148,ACC-186,SKU-BNK-02,2024-09-09,2024-09-28,Closed,19,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,82887.34,22242.33,0,0,4,5
+TKT-00068,ORD-00149,ACC-129,SKU-PIL-01,2024-06-05,2024-06-21,Closed,16,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,1214.47,445.65,0,0,4,4
+TKT-00069,ORD-00150,ACC-215,SKU-CST-01,2024-10-29,2024-12-02,Closed,34,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,26262.81,17105.29,0,4,3,12
+TKT-00070,ORD-00155,ACC-016,SKU-COT-02,2025-04-26,2025-05-02,Closed,6,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,4516.28,1718.89,0,0,5,2
+TKT-00071,ORD-00156,ACC-082,SKU-BNK-01,2025-07-06,2025-07-29,Closed,23,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,22456.20,13594.26,0,2,4,8
+TKT-00072,ORD-00162,ACC-053,SKU-BNK-02,2025-05-10,2025-05-22,Closed,12,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,122596.92,86605.42,0,0,5,3
+TKT-00073,ORD-00165,ACC-231,SKU-MAT-01,2024-07-25,2024-08-08,Closed,14,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,4714.08,3199.10,0,0,4,4
+TKT-00074,ORD-00167,ACC-209,SKU-COT-03,2024-08-19,2024-09-12,Closed,24,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,13802.52,11160.39,0,0,3,6
+TKT-00075,ORD-00168,ACC-198,SKU-MAT-02,2025-03-04,2025-03-17,Closed,13,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,5302.69,2375.84,0,0,4,3
+TKT-00076,ORD-00169,ACC-184,SKU-PIL-01,2025-02-08,2025-03-15,Closed,35,30,Breached,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,891.29,751.89,0,4,3,12
+TKT-00077,ORD-00170,ACC-171,SKU-COT-01,2025-06-23,2025-07-05,Closed,12,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,2668.43,1495.68,0,0,5,3
+TKT-00078,ORD-00172,ACC-207,SKU-MAT-01,2024-03-30,2024-04-25,Closed,26,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,512.22,398.51,0,2,4,8
+TKT-00079,ORD-00178,ACC-017,SKU-BNK-01,2024-03-24,2024-04-07,Closed,14,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,143069.86,50521.85,0,0,4,4
+TKT-00080,ORD-00180,ACC-126,SKU-MAT-03,2024-11-19,2024-12-02,Closed,13,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,9541.67,7142.48,0,0,3,3
+TKT-00081,ORD-00185,ACC-020,SKU-PIL-01,2024-02-23,2024-04-01,Closed,38,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,8296.73,3064.03,0,3,3,12
+TKT-00082,ORD-00186,ACC-165,SKU-CST-01,2024-07-03,2024-08-02,Closed,30,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,40357.58,20653.55,0,3,2,10
+TKT-00083,ORD-00187,ACC-077,SKU-MAT-01,2024-02-06,2024-02-28,Closed,22,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,5719.39,4457.89,0,0,3,5
+TKT-00084,ORD-00199,ACC-210,SKU-BNK-02,2025-04-22,2025-05-03,Closed,11,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,58344.45,41187.20,0,0,5,3
+TKT-00085,ORD-00201,ACC-218,SKU-BNK-01,2025-09-15,2025-10-21,Closed,36,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,51884.63,23913.36,0,3,2,11
+TKT-00086,ORD-00202,ACC-112,SKU-HSP-02,2025-06-09,2025-06-25,Closed,16,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,21139.44,7090.07,0,0,4,4
+TKT-00087,ORD-00203,ACC-219,SKU-COT-03,2025-08-17,2025-09-08,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,2760.57,746.04,0,0,3,5
+TKT-00088,ORD-00204,ACC-125,SKU-COT-03,2024-09-03,2024-09-28,Closed,25,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,12428.71,7754.75,0,1,3,7
+TKT-00089,ORD-00205,ACC-137,SKU-STR-01,2025-07-24,2025-08-10,Closed,17,30,Met,Incorrect Size / Finish Dispatched,Low,Dispatch & Assembly,11195.98,8343.63,0,1,3,5
+TKT-00090,ORD-00208,ACC-154,SKU-ALM-02,2025-08-31,2025-09-21,Closed,21,30,Met,Incorrect Size / Finish Dispatched,High,Dispatch & Assembly,8828.71,6490.10,0,2,4,7
+TKT-00091,ORD-00211,ACC-139,SKU-HSP-03,2025-10-04,2025-10-19,Closed,15,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,229507.04,93533.25,0,1,3,5
+TKT-00092,ORD-00213,ACC-071,SKU-MAT-01,2025-07-03,2025-07-10,Closed,7,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,3884.56,2920.43,0,0,4,2
+TKT-00093,ORD-00215,ACC-233,SKU-ALM-03,2025-04-18,2025-05-08,Closed,20,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,90659.72,46315.48,0,0,3,5
+TKT-00094,ORD-00216,ACC-117,SKU-ALM-02,2025-04-28,2025-05-15,Closed,17,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,5047.72,3098.66,0,1,4,5
+TKT-00095,ORD-00217,ACC-033,SKU-BNK-01,2024-10-17,2024-10-21,Closed,4,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,42788.00,32461.50,1,0,5,1
+TKT-00096,ORD-00218,ACC-137,SKU-MAT-03,2025-06-27,2025-07-14,Closed,17,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,4796.91,1532.06,0,2,4,6
+TKT-00097,ORD-00226,ACC-078,SKU-PIL-01,2025-05-18,2025-06-12,Closed,25,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,2267.95,1048.03,0,1,3,7
+TKT-00098,ORD-00227,ACC-142,SKU-ALM-03,2024-05-31,2024-06-22,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,23045.84,6416.25,0,1,4,6
+TKT-00099,ORD-00228,ACC-170,SKU-CST-02,2025-08-24,2025-09-25,Closed,32,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,43898.53,19154.65,0,2,2,10
+TKT-00100,ORD-00230,ACC-110,SKU-STR-01,2024-06-02,2024-06-11,Closed,9,30,Met,Documentation / Warranty Letter Delay,High,Accounts & Compliance,4359.81,2259.53,0,0,5,2
+TKT-00101,ORD-00235,ACC-127,SKU-COT-04,2024-04-25,2024-05-13,Closed,18,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,10390.25,8629.08,0,1,4,5
+TKT-00102,ORD-00236,ACC-138,SKU-CST-01,2025-06-28,2025-07-08,Closed,10,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,10888.77,7035.63,0,0,5,3
+TKT-00103,ORD-00239,ACC-034,SKU-PIL-01,2024-05-06,2024-05-23,Closed,17,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,304.61,89.51,0,0,4,4
+TKT-00104,ORD-00240,ACC-004,SKU-ALM-01,2025-07-05,2025-07-30,Closed,25,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,4742.45,3510.54,0,1,3,7
+TKT-00105,ORD-00241,ACC-181,SKU-PIL-01,2025-07-11,2025-08-07,Closed,27,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,285.18,229.64,0,4,2,10
+TKT-00106,ORD-00242,ACC-227,SKU-BNK-03,2024-02-20,2024-03-03,Closed,12,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,5358.97,4534.37,0,0,5,3
+TKT-00107,ORD-00245,ACC-233,SKU-COT-02,2025-09-24,2025-10-12,Closed,18,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,17715.03,11872.75,0,1,3,5
+TKT-00108,ORD-00249,ACC-230,SKU-ALM-01,2025-08-15,2025-08-23,Closed,8,30,Met,Documentation / Warranty Letter Delay,High,Accounts & Compliance,12465.39,9396.02,0,0,4,2
+TKT-00109,ORD-00251,ACC-024,SKU-STR-02,2025-08-30,2025-09-24,Closed,25,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,58627.92,30020.88,0,0,4,6
+TKT-00110,ORD-00252,ACC-041,SKU-COT-01,2025-02-03,2025-02-16,Closed,13,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,12707.70,5869.20,0,0,4,3
+TKT-00111,ORD-00257,ACC-165,SKU-COT-03,2024-09-12,2024-10-20,Closed,38,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,79213.21,26306.40,0,2,1,11
+TKT-00112,ORD-00265,ACC-107,SKU-COT-05,2024-09-04,2024-09-28,Closed,24,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,66129.94,27637.45,0,0,4,6
+TKT-00113,ORD-00266,ACC-135,SKU-ALM-01,2024-08-11,2024-09-12,Closed,32,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,36985.95,26450.40,0,4,1,12
+TKT-00114,ORD-00270,ACC-023,SKU-HSP-01,2024-09-04,2024-09-11,Closed,7,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,33292.85,15494.14,0,0,5,2
+TKT-00115,ORD-00272,ACC-025,SKU-PIL-01,2025-04-08,2025-04-27,Closed,19,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,578.10,462.14,0,1,4,6
+TKT-00116,ORD-00273,ACC-052,SKU-PIL-01,2024-08-10,2024-09-05,Closed,26,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,1166.26,903.43,0,2,3,8
+TKT-00117,ORD-00274,ACC-105,SKU-BNK-03,2025-01-20,2025-02-06,Closed,17,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,16422.50,8491.26,0,1,4,5
+TKT-00118,ORD-00275,ACC-207,SKU-COT-01,2024-07-20,2024-08-15,Closed,26,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,5338.90,3408.93,0,3,3,9
+TKT-00119,ORD-00276,ACC-009,SKU-MAT-01,2025-06-29,2025-08-07,Closed,39,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,13011.07,8991.64,0,3,2,12
+TKT-00120,ORD-00277,ACC-043,SKU-ALM-02,2026-01-06,2026-02-12,Closed,37,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,58697.92,44621.73,0,3,2,12
+TKT-00121,ORD-00279,ACC-168,SKU-BNK-02,2025-07-15,2025-08-13,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,12109.32,5922.69,0,2,4,9
+TKT-00122,ORD-00282,ACC-139,SKU-MAT-03,2024-04-03,2024-04-11,Closed,8,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,2934.24,2312.76,0,0,5,2
+TKT-00123,ORD-00285,ACC-010,SKU-COT-05,2025-03-20,2025-04-05,Closed,16,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,11912.77,4038.04,0,1,4,5
+TKT-00124,ORD-00288,ACC-190,SKU-BNK-01,2025-06-29,2025-07-29,Closed,30,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,36114.92,23944.96,0,4,4,11
+TKT-00125,ORD-00289,ACC-046,SKU-ALM-03,2025-09-19,2025-09-28,Closed,9,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,25865.30,21519.30,0,0,5,2
+TKT-00126,ORD-00290,ACC-045,SKU-ALM-02,2024-07-11,2024-07-18,Closed,7,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,3561.99,2855.15,0,0,4,2
+TKT-00127,ORD-00291,ACC-214,SKU-MAT-02,2025-06-13,2025-07-19,Closed,36,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,11057.07,7769.27,0,2,2,10
+TKT-00128,ORD-00293,ACC-091,SKU-STR-01,2024-09-20,2024-09-25,Closed,5,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,4947.01,1567.60,0,0,5,2
+TKT-00129,ORD-00294,ACC-061,SKU-MAT-01,2025-08-21,2025-09-13,Closed,23,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,1856.21,944.97,0,2,4,8
+TKT-00130,ORD-00299,ACC-250,SKU-ALM-03,2025-01-18,2025-02-21,Closed,34,30,Breached,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,207097.34,109741.51,0,2,1,10
+TKT-00131,ORD-00302,ACC-185,SKU-BNK-02,2025-09-17,2025-10-17,Closed,30,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,55879.00,31050.58,0,2,2,9
+TKT-00132,ORD-00303,ACC-050,SKU-MAT-02,2024-08-12,2024-08-18,Closed,6,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,2391.98,1708.83,0,0,5,2
+TKT-00133,ORD-00306,ACC-060,SKU-BNK-01,2024-08-09,2024-08-21,Closed,12,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,25410.66,14237.46,0,0,4,3
+TKT-00134,ORD-00313,ACC-248,SKU-BNK-03,2025-02-08,2025-03-03,Closed,23,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,18495.05,9217.28,0,1,4,7
+TKT-00135,ORD-00314,ACC-127,SKU-PIL-01,2024-07-08,2024-07-25,Closed,17,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,648.48,541.25,0,1,4,5
+TKT-00136,ORD-00316,ACC-150,SKU-COT-02,2025-05-27,2025-06-22,Closed,26,30,Met,Incorrect Size / Finish Dispatched,High,Dispatch & Assembly,4415.92,3057.88,0,4,3,10
+TKT-00137,ORD-00319,ACC-214,SKU-PIL-01,2024-06-20,2024-07-26,Closed,36,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,1381.84,534.70,0,3,1,11
+TKT-00138,ORD-00320,ACC-177,SKU-ALM-03,2025-03-29,2025-04-19,Closed,21,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,36138.37,18757.53,0,1,3,6
+TKT-00139,ORD-00321,ACC-235,SKU-ALM-01,2025-08-21,2025-09-19,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,17919.30,6385.00,0,2,4,9
+TKT-00140,ORD-00323,ACC-010,SKU-COT-04,2025-07-14,2025-08-25,Closed,42,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,12484.39,8839.35,0,3,2,13
+TKT-00141,ORD-00328,ACC-104,SKU-BNK-02,2025-10-08,2025-11-09,Closed,32,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,130133.41,39774.86,0,2,2,10
+TKT-00142,ORD-00330,ACC-169,SKU-ALM-01,2025-08-31,2025-09-08,Closed,8,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,3382.64,2799.99,0,0,4,2
+TKT-00143,ORD-00331,ACC-133,SKU-MAT-02,2024-03-26,2024-04-26,Closed,31,30,Breached,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,8407.20,6341.34,0,3,1,10
+TKT-00144,ORD-00332,ACC-043,SKU-STR-01,2025-07-15,2025-08-06,Closed,22,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,11549.00,9412.47,0,1,4,6
+TKT-00145,ORD-00334,ACC-210,SKU-BNK-02,2025-09-15,2025-09-19,Closed,4,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,21809.38,6422.25,1,0,5,1
+TKT-00146,ORD-00335,ACC-029,SKU-BNK-02,2025-07-02,2025-07-13,Closed,11,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,30305.29,18123.85,0,0,5,3
+TKT-00147,ORD-00336,ACC-066,SKU-PIL-01,2025-08-10,2025-09-03,Closed,24,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,2101.04,850.54,0,1,4,7
+TKT-00148,ORD-00337,ACC-116,SKU-PIL-01,2025-08-16,2025-09-10,Closed,25,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,948.12,579.01,0,2,3,8
+TKT-00149,ORD-00340,ACC-208,SKU-MAT-01,2024-04-29,2024-05-21,Closed,22,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,1563.86,947.37,0,2,4,7
+TKT-00150,ORD-00341,ACC-204,SKU-COT-02,2024-08-01,2024-08-22,Closed,21,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,8579.78,5296.60,0,1,3,6
+TKT-00151,ORD-00345,ACC-236,SKU-BNK-03,2024-11-20,2024-12-17,Closed,27,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,6079.26,3081.29,0,3,2,9
+TKT-00152,ORD-00347,ACC-021,SKU-HSP-01,2025-06-06,2025-07-13,Closed,37,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,75105.18,34120.95,0,4,2,13
+TKT-00153,ORD-00349,ACC-207,SKU-BNK-03,2025-07-17,2025-07-31,Closed,14,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,7773.83,2358.14,0,0,3,4
+TKT-00154,ORD-00353,ACC-209,SKU-STR-02,2024-06-12,2024-07-08,Closed,26,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,7067.23,5390.14,0,4,4,10
+TKT-00155,ORD-00357,ACC-060,SKU-BNK-01,2025-11-17,2025-12-04,Closed,17,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,75593.50,57448.86,0,0,3,4
+TKT-00156,ORD-00358,ACC-221,SKU-COT-02,2024-02-19,2024-03-13,Closed,23,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,4647.22,1554.93,0,2,4,8
+TKT-00157,ORD-00359,ACC-233,SKU-CST-01,2024-12-02,2024-12-18,Closed,16,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,15803.36,12422.72,0,2,4,6
+TKT-00158,ORD-00361,ACC-149,SKU-MAT-02,2025-09-11,2025-09-16,Closed,5,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,2868.76,2323.96,0,0,5,2
+TKT-00159,ORD-00362,ACC-002,SKU-BNK-03,2024-11-02,2024-12-01,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,4926.93,3095.64,0,3,3,10
+TKT-00160,ORD-00364,ACC-180,SKU-MAT-01,2024-08-12,2024-08-25,Closed,13,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,306.06,241.87,0,0,3,3
+TKT-00161,ORD-00366,ACC-151,SKU-MAT-02,2025-07-16,2025-08-07,Closed,22,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,991.54,653.62,0,2,4,7
+TKT-00162,ORD-00367,ACC-130,SKU-BNK-02,2024-06-23,2024-06-27,Closed,4,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,27799.28,15769.27,1,0,5,1
+TKT-00163,ORD-00370,ACC-020,SKU-PIL-01,2024-04-21,2024-05-09,Closed,18,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,3831.69,1974.78,0,2,4,6
+TKT-00164,ORD-00372,ACC-020,SKU-HSP-03,2024-05-28,2024-06-14,Closed,17,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,152844.78,99932.92,0,2,4,6
+TKT-00165,ORD-00373,ACC-060,SKU-BNK-02,2024-11-21,2024-12-26,Closed,35,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,60269.98,15312.60,0,4,2,12
+TKT-00166,ORD-00375,ACC-227,SKU-COT-02,2025-08-03,2025-09-04,Closed,32,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,32135.38,23723.21,0,3,1,11
+TKT-00167,ORD-00378,ACC-234,SKU-BNK-03,2025-06-22,2025-07-14,Closed,22,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,100999.51,61787.29,0,0,3,5
+TKT-00168,ORD-00380,ACC-184,SKU-STR-02,2024-06-30,2024-08-11,Closed,42,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,32779.28,13481.95,0,2,3,12
+TKT-00169,ORD-00381,ACC-028,SKU-COT-02,2024-06-18,2024-06-29,Closed,11,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,6000.47,1615.23,0,0,4,3
+TKT-00170,ORD-00382,ACC-165,SKU-CST-02,2024-03-04,2024-03-24,Closed,20,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,3833.82,1484.95,0,0,4,5
+TKT-00171,ORD-00385,ACC-152,SKU-MAT-01,2024-11-22,2024-12-07,Closed,15,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,2478.10,801.74,0,1,4,5
+TKT-00172,ORD-00386,ACC-099,SKU-PIL-01,2025-07-11,2025-08-06,Closed,26,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,3680.69,2137.94,0,3,2,9
+TKT-00173,ORD-00388,ACC-231,SKU-BNK-02,2024-05-10,2024-05-23,Closed,13,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,319264.38,118015.85,0,0,3,3
+TKT-00174,ORD-00391,ACC-235,SKU-HSP-02,2025-08-02,2025-08-08,Closed,6,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,20848.15,10828.36,0,0,5,2
+TKT-00175,ORD-00395,ACC-083,SKU-HSP-03,2024-09-21,2024-10-06,Closed,15,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,20315.30,14721.20,0,1,3,5
+TKT-00176,ORD-00397,ACC-043,SKU-CST-02,2025-08-16,2025-09-10,Closed,25,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,14356.51,4354.77,0,2,4,8
+TKT-00177,ORD-00402,ACC-091,SKU-PIL-01,2024-11-30,2024-12-12,Closed,12,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,146.67,108.62,0,0,5,3
+TKT-00178,ORD-00403,ACC-051,SKU-MAT-02,2025-06-09,2025-06-18,Closed,9,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,4173.59,1910.28,0,0,4,2
+TKT-00179,ORD-00406,ACC-223,SKU-STR-02,2024-04-17,2024-05-08,Closed,21,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,15218.94,4646.52,0,0,4,5
+TKT-00180,ORD-00408,ACC-149,SKU-COT-01,2025-07-03,2025-07-17,Closed,14,30,Met,Documentation / Warranty Letter Delay,Medium,Accounts & Compliance,3542.02,2556.37,0,0,4,4
+TKT-00181,ORD-00409,ACC-152,SKU-MAT-01,2025-08-26,2025-09-13,Closed,18,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,8626.47,7249.52,0,2,3,6
+TKT-00182,ORD-00418,ACC-071,SKU-MAT-01,2024-07-16,2024-08-01,Closed,16,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,9745.45,6787.41,0,0,3,4
+TKT-00183,ORD-00422,ACC-025,SKU-COT-04,2024-04-06,2024-04-12,Closed,6,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,6786.60,2668.50,0,0,5,2
+TKT-00184,ORD-00423,ACC-055,SKU-HSP-03,2025-11-13,2025-12-05,Closed,22,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,16971.41,6002.23,0,1,4,6
+TKT-00185,ORD-00424,ACC-012,SKU-CST-01,2025-08-06,2025-08-29,Closed,23,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,10634.13,6168.93,0,2,3,8
+TKT-00186,ORD-00425,ACC-164,SKU-COT-05,2024-08-26,2024-09-21,Closed,26,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,9738.89,7903.32,0,4,3,10
+TKT-00187,ORD-00427,ACC-153,SKU-CST-02,2025-08-10,2025-09-05,Closed,26,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,30041.23,14655.57,0,3,4,9
+TKT-00188,ORD-00429,ACC-227,SKU-COT-01,2025-10-09,2025-11-09,Closed,31,30,Breached,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,21446.33,7963.54,0,3,2,10
+TKT-00189,ORD-00431,ACC-085,SKU-HSP-02,2025-04-03,2025-05-03,Closed,30,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,212349.00,126476.19,0,3,2,10
+TKT-00190,ORD-00432,ACC-023,SKU-PIL-01,2024-03-17,2024-04-06,Closed,20,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,1731.54,849.36,0,1,4,6
+TKT-00191,ORD-00434,ACC-197,SKU-ALM-02,2024-08-02,2024-08-25,Closed,23,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,11384.51,5312.66,0,1,4,7
+TKT-00192,ORD-00435,ACC-071,SKU-CST-02,2024-06-26,2024-07-09,Closed,13,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,6747.36,3539.18,0,0,3,3
+TKT-00193,ORD-00438,ACC-074,SKU-ALM-03,2025-07-01,2025-07-18,Closed,17,30,Met,Weld Joint / Stability Defect,High,Factory Quality Control,10472.54,5978.05,0,2,3,6
+TKT-00194,ORD-00440,ACC-187,SKU-HSP-01,2025-10-08,2025-11-04,Closed,27,30,Met,Documentation / Warranty Letter Delay,High,Accounts & Compliance,31459.22,12156.78,0,2,4,8
+TKT-00195,ORD-00444,ACC-158,SKU-MAT-02,2024-07-15,2024-08-15,Closed,31,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,3236.58,1573.25,0,2,2,9
+TKT-00196,ORD-00445,ACC-068,SKU-COT-02,2025-01-06,2025-01-26,Closed,20,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,5906.52,3124.33,0,0,3,5
+TKT-00197,ORD-00451,ACC-024,SKU-MAT-02,2025-08-21,2025-09-02,Closed,12,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,1689.36,1133.44,0,0,4,3
+TKT-00198,ORD-00458,ACC-088,SKU-COT-01,2025-06-16,2025-07-13,Closed,27,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,34070.31,16770.12,0,4,4,10
+TKT-00199,ORD-00460,ACC-226,SKU-MAT-03,2025-11-04,2025-11-26,Closed,22,30,Met,Documentation / Warranty Letter Delay,High,Accounts & Compliance,9526.46,6682.95,0,1,4,6
+TKT-00200,ORD-00462,ACC-176,SKU-ALM-03,2026-01-20,2026-02-05,Closed,16,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,30353.87,25299.24,0,2,4,6
+TKT-00201,ORD-00463,ACC-170,SKU-CST-01,2025-10-03,2025-10-17,Closed,14,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,32295.85,10003.50,0,0,4,4
+TKT-00202,ORD-00465,ACC-154,SKU-ALM-02,2025-12-08,2025-12-16,Closed,8,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,8135.42,2773.57,0,0,5,2
+TKT-00203,ORD-00468,ACC-145,SKU-MAT-01,2024-06-26,2024-07-27,Closed,31,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,24357.57,7720.94,0,4,1,11
+TKT-00204,ORD-00471,ACC-020,SKU-MAT-03,2025-05-26,2025-06-24,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,32597.78,17402.93,0,4,4,11
+TKT-00205,ORD-00472,ACC-003,SKU-HSP-03,2025-09-17,2025-10-22,Closed,35,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,223001.80,56577.31,0,4,2,12
+TKT-00206,ORD-00474,ACC-113,SKU-ALM-02,2025-01-04,2025-01-25,Closed,21,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,5219.81,4309.17,0,0,4,5
+TKT-00207,ORD-00478,ACC-033,SKU-CST-02,2024-05-31,2024-06-24,Closed,24,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,125245.54,36660.48,0,0,3,6
+TKT-00208,ORD-00479,ACC-185,SKU-ALM-03,2024-09-17,2024-10-07,Closed,20,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,41521.58,28279.02,0,1,4,6
+TKT-00209,ORD-00482,ACC-067,SKU-COT-01,2024-06-09,2024-07-13,Closed,34,30,Breached,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,2435.11,898.74,0,4,3,12
+TKT-00210,ORD-00483,ACC-173,SKU-ALM-03,2024-08-13,2024-08-22,Closed,9,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,48467.85,35335.35,0,0,5,2
+TKT-00211,ORD-00486,ACC-009,SKU-PIL-01,2025-08-17,2025-09-05,Closed,19,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,411.47,173.45,0,1,4,6
+TKT-00212,ORD-00488,ACC-032,SKU-COT-02,2024-05-15,2024-06-11,Closed,27,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,11878.94,8942.70,0,2,2,8
+TKT-00213,ORD-00489,ACC-104,SKU-ALM-03,2025-03-24,2025-04-28,Closed,35,30,Breached,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,50074.06,28767.73,0,2,2,10
+TKT-00214,ORD-00490,ACC-121,SKU-ALM-01,2024-10-29,2024-11-19,Closed,21,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,33326.18,23752.73,0,2,3,7
+TKT-00215,ORD-00493,ACC-012,SKU-STR-02,2025-05-07,2025-05-25,Closed,18,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,5006.64,2491.41,0,2,4,6
+TKT-00216,ORD-00496,ACC-121,SKU-PIL-01,2024-11-14,2024-12-07,Closed,23,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,300.89,227.43,0,0,4,6
+TKT-00217,ORD-00501,ACC-057,SKU-MAT-03,2025-08-19,2025-08-31,Closed,12,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,1868.94,1265.56,0,0,5,3
+TKT-00218,ORD-00503,ACC-044,SKU-ALM-03,2025-07-31,2025-08-11,Closed,11,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,3366.80,2253.89,0,0,5,3
+TKT-00219,ORD-00504,ACC-180,SKU-COT-01,2025-04-28,2025-05-12,Closed,14,30,Met,Incorrect Size / Finish Dispatched,High,Dispatch & Assembly,2177.06,1012.31,0,0,4,4
+TKT-00220,ORD-00506,ACC-074,SKU-ALM-03,2024-11-21,2024-12-02,Closed,11,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,4338.95,2194.82,0,0,5,3
+TKT-00221,ORD-00507,ACC-209,SKU-ALM-02,2025-03-23,2025-04-13,Closed,21,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,9875.25,5397.96,0,1,4,6
+TKT-00222,ORD-00508,ACC-026,SKU-ALM-03,2025-07-15,2025-07-26,Closed,11,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,10393.61,6420.65,0,0,4,3
+TKT-00223,ORD-00509,ACC-018,SKU-COT-04,2024-05-27,2024-06-30,Closed,34,30,Breached,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,19849.16,6566.22,0,2,2,10
+TKT-00224,ORD-00512,ACC-174,SKU-COT-01,2025-07-10,2025-08-10,Closed,31,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,19556.18,9969.78,0,3,3,10
+TKT-00225,ORD-00516,ACC-231,SKU-BNK-01,2025-06-25,2025-07-17,Closed,22,30,Met,Documentation / Warranty Letter Delay,High,Accounts & Compliance,36033.70,14075.53,0,1,3,6
+TKT-00226,ORD-00518,ACC-062,SKU-MAT-02,2025-06-07,2025-07-02,Closed,25,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,3931.50,1307.18,0,1,2,7
+TKT-00227,ORD-00519,ACC-169,SKU-STR-02,2025-08-30,2025-09-19,Closed,20,30,Met,Weld Joint / Stability Defect,High,Factory Quality Control,6815.20,3949.98,0,0,4,5
+TKT-00228,ORD-00521,ACC-017,SKU-MAT-02,2024-07-12,2024-08-05,Closed,24,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,20990.82,5378.71,0,2,4,8
+TKT-00229,ORD-00525,ACC-121,SKU-HSP-02,2025-09-11,2025-09-21,Closed,10,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,18929.42,12165.31,0,0,5,3
+TKT-00230,ORD-00526,ACC-146,SKU-CST-02,2025-05-24,2025-06-04,Closed,11,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,28915.77,23388.44,0,0,5,3
+TKT-00231,ORD-00529,ACC-091,SKU-STR-01,2024-08-11,2024-09-01,Closed,21,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,29158.84,9869.75,0,2,3,7
+TKT-00232,ORD-00530,ACC-129,SKU-ALM-01,2025-08-01,2025-08-17,Closed,16,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,25060.24,11946.32,0,0,4,4
+TKT-00233,ORD-00533,ACC-080,SKU-HSP-01,2025-08-22,2025-10-03,Closed,42,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,31552.73,19518.05,0,4,2,14
+TKT-00234,ORD-00534,ACC-079,SKU-CST-02,2025-10-01,2025-10-16,Closed,15,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,4888.27,2843.93,0,2,4,6
+TKT-00235,ORD-00536,ACC-092,SKU-MAT-01,2024-07-13,2024-08-06,Closed,24,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,14932.55,12657.53,0,1,4,7
+TKT-00236,ORD-00541,ACC-022,SKU-CST-01,2025-07-24,2025-08-31,Closed,38,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,3168.76,2356.56,0,3,2,12
+TKT-00237,ORD-00543,ACC-189,SKU-STR-01,2025-05-05,2025-05-31,Closed,26,30,Met,Weld Joint / Stability Defect,High,Factory Quality Control,33170.59,10556.07,0,4,4,10
+TKT-00238,ORD-00544,ACC-055,SKU-HSP-01,2025-09-15,2025-10-19,Closed,34,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,12161.41,7663.39,0,4,1,12
+TKT-00239,ORD-00547,ACC-217,SKU-COT-01,2025-05-21,2025-06-05,Closed,15,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,38176.02,26886.81,0,0,4,4
+TKT-00240,ORD-00549,ACC-037,SKU-STR-02,2025-11-25,2025-12-21,Closed,26,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,114707.35,57743.25,0,2,3,8
+TKT-00241,ORD-00550,ACC-120,SKU-COT-04,2025-05-23,2025-06-15,Closed,23,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,9838.79,2526.10,0,0,3,6
+TKT-00242,ORD-00551,ACC-044,SKU-PIL-01,2024-05-16,2024-06-08,Closed,23,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,187.98,107.83,0,0,4,6
+TKT-00243,ORD-00552,ACC-061,SKU-MAT-02,2025-07-18,2025-07-27,Closed,9,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,3019.62,942.75,0,0,5,2
+TKT-00244,ORD-00553,ACC-222,SKU-MAT-01,2024-12-10,2024-12-31,Closed,21,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,2167.35,1505.96,0,1,4,6
+TKT-00245,ORD-00557,ACC-023,SKU-STR-01,2025-04-08,2025-05-04,Closed,26,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,155565.21,68054.87,0,3,2,9
+TKT-00246,ORD-00558,ACC-123,SKU-MAT-03,2024-03-27,2024-04-12,Closed,16,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,9115.07,3939.23,0,1,4,5
+TKT-00247,ORD-00559,ACC-088,SKU-COT-02,2024-06-08,2024-07-02,Closed,24,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,53488.98,43245.05,0,0,3,6
+TKT-00248,ORD-00560,ACC-244,SKU-ALM-02,2025-08-24,2025-09-08,Closed,15,30,Met,Documentation / Warranty Letter Delay,Low,Accounts & Compliance,3943.72,1507.76,0,1,3,5
+TKT-00249,ORD-00561,ACC-139,SKU-HSP-01,2024-09-27,2024-10-26,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,34426.23,13453.39,0,3,3,10
+TKT-00250,ORD-00562,ACC-096,SKU-STR-01,2024-08-22,2024-09-06,Closed,15,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,8385.23,6314.54,0,0,3,4
+TKT-00251,ORD-00563,ACC-204,SKU-COT-02,2024-06-12,2024-06-25,Closed,13,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,50159.40,20093.99,0,0,4,3
+TKT-00252,ORD-00566,ACC-071,SKU-COT-02,2025-12-18,2026-01-25,Closed,38,30,Breached,Weld Joint / Stability Defect,High,Factory Quality Control,35622.56,19697.98,0,4,2,13
+TKT-00253,ORD-00570,ACC-018,SKU-PIL-01,2025-03-13,2025-04-11,Closed,29,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,1127.04,808.99,0,3,4,10
+TKT-00254,ORD-00571,ACC-218,SKU-CST-02,2025-12-05,,Escalated,26,30,At Risk (23-30d),Weld Joint / Stability Defect,High,Factory Quality Control,62028.07,0,0,2,,8
+TKT-00255,ORD-00572,ACC-077,SKU-BNK-01,2024-08-20,2024-09-12,Closed,23,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,86281.50,60832.23,0,0,3,6
+TKT-00256,ORD-00573,ACC-055,SKU-HSP-02,2025-09-19,2025-10-10,Closed,21,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,2940.96,2369.95,0,0,4,5
+TKT-00257,ORD-00577,ACC-224,SKU-PIL-01,2025-05-16,2025-05-25,Closed,9,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,727.47,263.92,0,0,4,2
+TKT-00258,ORD-00578,ACC-062,SKU-PIL-01,2025-01-12,2025-02-19,Closed,38,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,1704.79,1051.62,0,3,3,12
+TKT-00259,ORD-00581,ACC-081,SKU-PIL-01,2024-08-18,2024-08-26,Closed,8,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,866.02,477.08,0,0,4,2
+TKT-00260,ORD-00582,ACC-023,SKU-ALM-01,2025-09-27,2025-10-18,Closed,21,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,24710.00,11332.32,0,1,4,6
+TKT-00261,ORD-00587,ACC-145,SKU-BNK-03,2025-09-17,2025-10-15,Closed,28,30,Met,Documentation / Warranty Letter Delay,Low,Accounts & Compliance,41532.15,20783.58,0,3,2,10
+TKT-00262,ORD-00588,ACC-088,SKU-MAT-02,2025-09-08,2025-09-20,Closed,12,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,17395.86,5873.40,0,0,5,3
+TKT-00263,ORD-00590,ACC-074,SKU-MAT-01,2024-12-31,2025-01-11,Closed,11,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,4177.12,2547.63,0,0,5,3
+TKT-00264,ORD-00594,ACC-214,SKU-MAT-02,2025-02-20,2025-03-09,Closed,17,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,13066.07,4740.52,0,1,4,5
+TKT-00265,ORD-00595,ACC-002,SKU-BNK-01,2026-01-11,2026-01-25,Closed,14,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,4110.31,1194.12,0,0,3,4
+TKT-00266,ORD-00606,ACC-245,SKU-BNK-01,2024-04-18,2024-05-11,Closed,23,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,14512.98,6393.86,0,1,3,7
+TKT-00267,ORD-00608,ACC-029,SKU-BNK-03,2024-05-01,2024-05-25,Closed,24,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,54652.15,25413.35,0,2,3,8
+TKT-00268,ORD-00610,ACC-054,SKU-ALM-03,2025-11-12,2025-11-22,Closed,10,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,47838.72,13725.47,0,0,4,3
+TKT-00269,ORD-00612,ACC-002,SKU-MAT-01,2024-10-07,2024-11-02,Closed,26,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,6738.81,3149.45,0,3,4,9
+TKT-00270,ORD-00617,ACC-243,SKU-COT-05,2025-07-02,2025-07-30,Closed,28,30,Met,Incorrect Size / Finish Dispatched,High,Dispatch & Assembly,16498.06,6414.05,0,4,2,11
+TKT-00271,ORD-00619,ACC-163,SKU-PIL-01,2024-08-09,2024-08-24,Closed,15,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,395.32,161.36,0,0,4,4
+TKT-00272,ORD-00620,ACC-197,SKU-COT-02,2025-07-29,2025-08-12,Closed,14,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,1916.77,1179.81,0,0,4,4
+TKT-00273,ORD-00621,ACC-141,SKU-PIL-01,2025-02-10,2025-02-22,Closed,12,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,7321.80,3915.38,0,0,4,3
+TKT-00274,ORD-00622,ACC-201,SKU-MAT-01,2025-02-16,2025-03-05,Closed,17,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,7036.28,3249.82,0,2,4,6
+TKT-00275,ORD-00623,ACC-125,SKU-CST-01,2025-05-26,2025-06-24,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,27529.07,15235.55,0,3,2,10
+TKT-00276,ORD-00624,ACC-145,SKU-MAT-01,2024-05-30,2024-06-12,Closed,13,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,2363.24,910.86,0,0,3,3
+TKT-00277,ORD-00625,ACC-164,SKU-COT-05,2025-07-18,2025-08-16,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,11116.61,6680.39,0,4,4,11
+TKT-00278,ORD-00633,ACC-174,SKU-COT-01,2024-11-04,2024-11-11,Closed,7,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,8727.77,2426.30,0,0,5,2
+TKT-00279,ORD-00635,ACC-231,SKU-COT-02,2025-07-05,2025-07-20,Closed,15,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,69194.15,43887.70,0,1,3,5
+TKT-00280,ORD-00638,ACC-249,SKU-ALM-03,2025-06-11,2025-07-11,Closed,30,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,15416.56,7557.35,0,2,3,9
+TKT-00281,ORD-00640,ACC-107,SKU-STR-02,2025-04-27,2025-05-20,Closed,23,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,13374.64,8521.85,0,2,4,8
+TKT-00282,ORD-00641,ACC-056,SKU-STR-02,2024-02-14,2024-02-21,Closed,7,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,2976.29,2324.16,0,0,4,2
+TKT-00283,ORD-00642,ACC-126,SKU-HSP-01,2024-05-31,2024-06-22,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,118335.49,65022.31,0,1,3,6
+TKT-00284,ORD-00643,ACC-235,SKU-STR-01,2025-06-16,2025-07-13,Closed,27,30,Met,Incorrect Size / Finish Dispatched,Low,Dispatch & Assembly,9934.75,6744.91,0,4,3,10
+TKT-00285,ORD-00645,ACC-163,SKU-PIL-01,2025-07-13,2025-07-31,Closed,18,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,1649.88,420.92,0,0,3,4
+TKT-00286,ORD-00646,ACC-137,SKU-MAT-03,2024-12-04,2024-12-13,Closed,9,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,3249.04,2006.23,0,0,4,2
+TKT-00287,ORD-00647,ACC-237,SKU-CST-01,2024-11-27,2024-12-15,Closed,18,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,22313.68,6115.10,0,2,4,6
+TKT-00288,ORD-00648,ACC-011,SKU-PIL-01,2024-08-04,2024-08-12,Closed,8,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,1293.91,923.04,0,0,5,2
+TKT-00289,ORD-00650,ACC-063,SKU-COT-02,2024-07-30,2024-08-27,Closed,28,30,Met,Incorrect Size / Finish Dispatched,High,Dispatch & Assembly,1951.07,766.11,0,3,3,10
+TKT-00290,ORD-00651,ACC-047,SKU-MAT-02,2025-07-02,2025-07-08,Closed,6,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,517.89,233.74,0,0,4,2
+TKT-00291,ORD-00657,ACC-211,SKU-BNK-03,2025-03-17,2025-04-04,Closed,18,30,Met,Documentation / Warranty Letter Delay,Low,Accounts & Compliance,5084.37,2762.52,0,2,3,6
+TKT-00292,ORD-00658,ACC-246,SKU-STR-01,2024-03-26,2024-04-29,Closed,34,30,Breached,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,24133.48,9994.52,0,2,3,10
+TKT-00293,ORD-00661,ACC-152,SKU-CST-01,2025-03-31,2025-04-08,Closed,8,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,8815.79,2792.54,0,0,4,2
+TKT-00294,ORD-00662,ACC-188,SKU-PIL-01,2025-10-08,2025-10-16,Closed,8,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,246.47,75.45,0,0,5,2
+TKT-00295,ORD-00665,ACC-070,SKU-MAT-01,2025-02-16,2025-03-24,Closed,36,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,23815.24,16489.25,0,4,1,12
+TKT-00296,ORD-00666,ACC-192,SKU-MAT-01,2024-07-26,2024-08-18,Closed,23,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,2127.54,1128.84,0,2,3,8
+TKT-00297,ORD-00670,ACC-055,SKU-HSP-03,2024-06-22,2024-07-15,Closed,23,30,Met,Documentation / Warranty Letter Delay,Medium,Accounts & Compliance,4669.93,3463.60,0,2,4,8
+TKT-00298,ORD-00673,ACC-114,SKU-ALM-02,2025-08-09,2025-08-31,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,19966.74,14844.00,0,2,4,7
+TKT-00299,ORD-00676,ACC-126,SKU-ALM-01,2025-10-25,2025-10-30,Closed,5,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,14675.76,5923.43,0,0,4,2
+TKT-00300,ORD-00679,ACC-146,SKU-CST-01,2025-03-05,2025-03-25,Closed,20,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,14762.32,9445.50,0,1,3,6
+TKT-00301,ORD-00680,ACC-046,SKU-COT-02,2025-06-23,2025-07-07,Closed,14,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,68065.70,22762.67,0,0,3,4
+TKT-00302,ORD-00681,ACC-041,SKU-ALM-02,2025-09-17,2025-10-15,Closed,28,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,49077.64,24688.31,0,2,4,9
+TKT-00303,ORD-00682,ACC-058,SKU-MAT-02,2024-05-01,2024-05-24,Closed,23,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,1633.78,484.98,0,1,3,7
+TKT-00304,ORD-00685,ACC-125,SKU-STR-02,2024-07-21,2024-07-27,Closed,6,30,Met,Documentation / Warranty Letter Delay,High,Accounts & Compliance,11029.77,9206.56,0,0,4,2
+TKT-00305,ORD-00690,ACC-105,SKU-ALM-02,2025-06-08,2025-06-28,Closed,20,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,7372.75,3230.65,0,0,4,5
+TKT-00306,ORD-00691,ACC-147,SKU-PIL-01,2025-06-11,2025-06-19,Closed,8,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,612.06,392.91,0,0,4,2
+TKT-00307,ORD-00693,ACC-207,SKU-BNK-02,2024-03-08,2024-03-29,Closed,21,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,9655.40,6803.48,0,2,4,7
+TKT-00308,ORD-00697,ACC-219,SKU-CST-01,2024-08-23,2024-09-01,Closed,9,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,5246.55,1690.44,0,0,4,2
+TKT-00309,ORD-00698,ACC-029,SKU-BNK-02,2024-09-21,2024-10-13,Closed,22,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,12872.75,7161.67,0,0,3,5
+TKT-00310,ORD-00700,ACC-166,SKU-PIL-01,2025-07-01,2025-07-24,Closed,23,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,270.99,225.67,0,2,3,8
+TKT-00311,ORD-00701,ACC-245,SKU-MAT-01,2024-10-04,2024-10-10,Closed,6,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,4237.43,1536.54,0,0,5,2
+TKT-00312,ORD-00703,ACC-044,SKU-BNK-02,2024-03-04,2024-03-23,Closed,19,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,14343.62,4640.78,0,0,4,5
+TKT-00313,ORD-00704,ACC-203,SKU-ALM-02,2025-05-30,2025-06-14,Closed,15,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,4868.86,1300.29,0,0,4,4
+TKT-00314,ORD-00711,ACC-181,SKU-MAT-01,2024-07-23,2024-07-29,Closed,6,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,1317.82,721.09,0,0,5,2
+TKT-00315,ORD-00712,ACC-247,SKU-COT-02,2025-05-23,2025-06-08,Closed,16,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,4597.86,2535.57,0,0,4,4
+TKT-00316,ORD-00713,ACC-203,SKU-COT-03,2025-09-16,2025-10-09,Closed,23,30,Met,Documentation / Warranty Letter Delay,Medium,Accounts & Compliance,843.03,262.63,0,0,4,6
+TKT-00317,ORD-00715,ACC-250,SKU-ALM-03,2025-06-30,2025-07-19,Closed,19,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,84685.90,32536.67,0,2,4,7
+TKT-00318,ORD-00717,ACC-167,SKU-STR-02,2025-09-18,2025-10-09,Closed,21,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,9787.94,5312.01,0,2,3,7
+TKT-00319,ORD-00719,ACC-145,SKU-PIL-01,2024-07-24,2024-08-31,Closed,38,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,9773.63,2792.83,0,4,2,13
+TKT-00320,ORD-00725,ACC-129,SKU-PIL-01,2025-05-24,2025-05-30,Closed,6,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,776.67,591.44,0,0,5,2
+TKT-00321,ORD-00726,ACC-055,SKU-HSP-03,2024-09-17,2024-09-21,Closed,4,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,4279.14,3205.97,1,0,5,1
+TKT-00322,ORD-00732,ACC-086,SKU-BNK-03,2024-07-29,2024-08-04,Closed,6,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,4463.26,1405.23,0,0,4,2
+TKT-00323,ORD-00733,ACC-003,SKU-MAT-03,2024-08-12,2024-09-06,Closed,25,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,4188.98,1848.43,0,2,2,8
+TKT-00324,ORD-00735,ACC-005,SKU-CST-01,2024-06-09,2024-06-25,Closed,16,30,Met,Weld Joint / Stability Defect,High,Factory Quality Control,11962.28,2998.90,0,2,4,6
+TKT-00325,ORD-00736,ACC-049,SKU-BNK-02,2025-08-09,2025-08-19,Closed,10,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,19505.92,8940.29,0,0,5,3
+TKT-00326,ORD-00737,ACC-176,SKU-MAT-01,2025-06-16,2025-06-30,Closed,14,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,19691.04,7441.99,0,0,3,4
+TKT-00327,ORD-00740,ACC-175,SKU-HSP-03,2024-06-29,2024-07-12,Closed,13,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,7940.58,2787.79,0,0,3,3
+TKT-00328,ORD-00745,ACC-001,SKU-COT-01,2024-09-18,2024-10-13,Closed,25,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,257.35,108.75,0,1,2,7
+TKT-00329,ORD-00746,ACC-028,SKU-MAT-01,2025-09-24,2025-09-30,Closed,6,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,9334.48,6649.30,0,0,5,2
+TKT-00330,ORD-00747,ACC-120,SKU-MAT-02,2024-11-09,2024-11-24,Closed,15,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,3656.68,3093.61,0,0,4,4
+TKT-00331,ORD-00748,ACC-049,SKU-BNK-02,2025-05-05,2025-06-03,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,59974.17,40210.32,0,4,3,11
+TKT-00332,ORD-00749,ACC-227,SKU-MAT-02,2025-03-30,2025-04-11,Closed,12,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,1724.19,814.32,0,0,5,3
+TKT-00333,ORD-00753,ACC-072,SKU-BNK-01,2024-10-14,2024-10-31,Closed,17,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,13233.26,9391.80,0,2,4,6
+TKT-00334,ORD-00755,ACC-042,SKU-ALM-02,2024-04-16,2024-05-08,Closed,22,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,6623.43,2835.20,0,1,4,6
+TKT-00335,ORD-00757,ACC-184,SKU-ALM-01,2024-08-24,2024-09-08,Closed,15,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,22069.53,7790.44,0,0,4,4
+TKT-00336,ORD-00758,ACC-177,SKU-PIL-01,2025-03-05,2025-03-25,Closed,20,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,425.58,338.36,0,2,3,7
+TKT-00337,ORD-00760,ACC-157,SKU-CST-01,2024-07-14,2024-07-25,Closed,11,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,19106.82,6454.25,0,0,4,3
+TKT-00338,ORD-00764,ACC-101,SKU-STR-02,2025-08-12,2025-08-31,Closed,19,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,9811.76,8165.24,0,1,4,6
+TKT-00339,ORD-00765,ACC-249,SKU-MAT-02,2024-08-12,2024-08-31,Closed,19,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,1780.21,705.17,0,2,4,7
+TKT-00340,ORD-00770,ACC-041,SKU-PIL-01,2024-07-17,2024-08-22,Closed,36,30,Breached,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,4530.77,2889.92,0,2,2,10
+TKT-00341,ORD-00771,ACC-222,SKU-COT-01,2024-12-27,2025-01-25,Closed,29,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,21790.09,14620.01,0,2,4,9
+TKT-00342,ORD-00779,ACC-239,SKU-STR-02,2024-08-02,2024-08-23,Closed,21,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,4685.21,3063.20,0,1,4,6
+TKT-00343,ORD-00780,ACC-245,SKU-COT-02,2024-10-05,2024-10-25,Closed,20,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,19128.50,6559.17,0,2,4,7
+TKT-00344,ORD-00781,ACC-137,SKU-ALM-01,2025-04-04,2025-04-27,Closed,23,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,19764.27,14579.80,0,1,4,7
+TKT-00345,ORD-00783,ACC-025,SKU-STR-02,2024-08-24,2024-09-17,Closed,24,30,Met,Documentation / Warranty Letter Delay,Low,Accounts & Compliance,4409.14,1836.87,0,2,4,8
+TKT-00346,ORD-00785,ACC-153,SKU-STR-02,2025-09-24,2025-10-05,Closed,11,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,3092.42,1891.71,0,0,4,3
+TKT-00347,ORD-00789,ACC-237,SKU-COT-03,2025-04-13,2025-05-04,Closed,21,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,1512.88,769.87,0,1,3,6
+TKT-00348,ORD-00791,ACC-017,SKU-COT-01,2024-09-21,2024-10-13,Closed,22,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,5351.26,4511.33,0,2,4,7
+TKT-00349,ORD-00797,ACC-005,SKU-CST-02,2024-09-11,2024-09-16,Closed,5,30,Met,Incorrect Size / Finish Dispatched,High,Dispatch & Assembly,14339.47,7983.06,0,0,4,2
+TKT-00350,ORD-00799,ACC-158,SKU-STR-02,2025-11-30,2025-12-13,Closed,13,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,1033.81,464.21,0,0,4,3
+TKT-00351,ORD-00800,ACC-237,SKU-CST-01,2024-09-17,2024-09-27,Closed,10,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,3303.42,2324.52,0,0,5,3
+TKT-00352,ORD-00804,ACC-007,SKU-HSP-02,2024-08-14,2024-08-27,Closed,13,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,35251.44,28215.77,0,0,3,3
+TKT-00353,ORD-00808,ACC-121,SKU-MAT-03,2024-11-22,2024-12-04,Closed,12,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,25209.01,18362.26,0,0,4,3
+TKT-00354,ORD-00811,ACC-208,SKU-MAT-01,2025-12-23,,Open,14,30,Within SLA,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,1997.82,0,0,0,,4
+TKT-00355,ORD-00812,ACC-004,SKU-STR-02,2024-08-17,2024-08-28,Closed,11,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,1024.10,830.95,0,0,4,3
+TKT-00356,ORD-00814,ACC-028,SKU-CST-01,2024-03-02,2024-03-23,Closed,21,30,Met,Weld Joint / Stability Defect,High,Factory Quality Control,40564.33,20887.93,0,0,4,5
+TKT-00357,ORD-00816,ACC-162,SKU-BNK-03,2025-04-08,2025-05-04,Closed,26,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,10023.02,8115.77,0,4,3,10
+TKT-00358,ORD-00818,ACC-068,SKU-BNK-01,2024-09-22,2024-10-14,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,10776.91,6702.34,0,1,4,6
+TKT-00359,ORD-00819,ACC-067,SKU-COT-02,2025-03-18,2025-04-04,Closed,17,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,3677.49,2892.04,0,1,4,5
+TKT-00360,ORD-00822,ACC-226,SKU-ALM-01,2025-08-19,2025-08-23,Closed,4,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,19653.68,13167.82,1,0,5,1
+TKT-00361,ORD-00823,ACC-158,SKU-STR-02,2025-07-01,2025-07-23,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,5108.54,3278.94,0,1,3,6
+TKT-00362,ORD-00825,ACC-238,SKU-BNK-01,2024-08-24,2024-09-28,Closed,35,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,35473.02,10662.70,0,2,1,10
+TKT-00363,ORD-00831,ACC-158,SKU-MAT-02,2025-07-08,2025-08-10,Closed,33,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,5187.57,1825.25,0,2,2,10
+TKT-00364,ORD-00833,ACC-186,SKU-BNK-03,2024-08-15,2024-08-25,Closed,10,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,30034.41,17068.71,0,0,4,3
+TKT-00365,ORD-00834,ACC-206,SKU-MAT-01,2024-09-02,2024-09-24,Closed,22,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,770.94,355.25,0,1,3,6
+TKT-00366,ORD-00838,ACC-211,SKU-BNK-01,2024-07-01,2024-07-05,Closed,4,30,Met,Documentation / Warranty Letter Delay,Low,Accounts & Compliance,13533.76,5593.72,1,0,5,1
+TKT-00367,ORD-00839,ACC-152,SKU-MAT-01,2025-07-20,2025-07-29,Closed,9,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,3203.64,2307.32,0,0,5,2
+TKT-00368,ORD-00844,ACC-059,SKU-CST-01,2025-05-27,2025-06-27,Closed,31,30,Breached,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,5642.28,2891.35,0,2,2,9
+TKT-00369,ORD-00845,ACC-229,SKU-PIL-01,2025-11-24,2025-12-06,Closed,12,30,Met,Incorrect Size / Finish Dispatched,Low,Dispatch & Assembly,118.39,36.66,0,0,5,3
+TKT-00370,ORD-00852,ACC-214,SKU-ALM-01,2024-10-21,2024-11-06,Closed,16,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,24303.55,7538.54,0,1,4,5
+TKT-00371,ORD-00855,ACC-179,SKU-HSP-02,2024-05-20,2024-06-08,Closed,19,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,29074.06,18271.49,0,2,3,7
+TKT-00372,ORD-00856,ACC-203,SKU-STR-02,2026-01-01,2026-01-20,Closed,19,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,2264.40,861.24,0,2,3,7
+TKT-00373,ORD-00860,ACC-070,SKU-PIL-01,2025-11-15,2025-12-15,Closed,30,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,3489.57,1354.47,0,4,2,11
+TKT-00374,ORD-00862,ACC-056,SKU-PIL-01,2025-12-28,2026-01-14,Closed,17,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,441.70,225.04,0,1,3,5
+TKT-00375,ORD-00865,ACC-095,SKU-HSP-03,2025-08-11,2025-08-25,Closed,14,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,16858.74,11722.04,0,0,4,4
+TKT-00376,ORD-00868,ACC-154,SKU-COT-03,2025-09-04,2025-10-01,Closed,27,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,17663.68,8952.23,0,3,3,9
+TKT-00377,ORD-00869,ACC-065,SKU-BNK-01,2025-07-30,2025-08-06,Closed,7,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,14171.07,8001.87,0,0,5,2
+TKT-00378,ORD-00870,ACC-245,SKU-MAT-01,2024-08-11,2024-09-02,Closed,22,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,3822.35,1375.08,0,0,4,5
+TKT-00379,ORD-00872,ACC-063,SKU-BNK-01,2024-03-01,2024-03-24,Closed,23,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,5849.57,3225.99,0,0,4,6
+TKT-00380,ORD-00874,ACC-188,SKU-PIL-01,2025-06-06,2025-06-19,Closed,13,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,754.91,421.21,0,0,4,3
+TKT-00381,ORD-00876,ACC-022,SKU-ALM-03,2024-08-22,2024-08-26,Closed,4,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,8787.57,6817.62,1,0,4,1
+TKT-00382,ORD-00878,ACC-076,SKU-ALM-02,2025-03-01,2025-03-04,Closed,3,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,6973.83,3897.88,1,0,5,1
+TKT-00383,ORD-00879,ACC-178,SKU-MAT-01,2024-09-03,2024-09-22,Closed,19,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,9926.86,7690.97,0,1,4,6
+TKT-00384,ORD-00881,ACC-083,SKU-HSP-01,2025-05-19,2025-06-11,Closed,23,30,Met,Delayed Delivery Beyond Promised Date,High,Operations Planning,2599.47,1739.13,0,0,4,6
+TKT-00385,ORD-00884,ACC-152,SKU-BNK-02,2025-09-08,2025-09-25,Closed,17,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,7389.67,2866.19,0,1,4,5
+TKT-00386,ORD-00886,ACC-175,SKU-STR-01,2025-09-01,2025-09-11,Closed,10,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,8423.54,6982.10,0,0,4,3
+TKT-00387,ORD-00890,ACC-071,SKU-CST-01,2024-08-25,2024-09-30,Closed,36,30,Breached,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,7679.86,3609.10,0,3,1,11
+TKT-00388,ORD-00891,ACC-012,SKU-STR-01,2024-07-06,2024-07-09,Closed,3,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,25020.33,17973.43,1,0,5,1
+TKT-00389,ORD-00892,ACC-029,SKU-BNK-02,2025-06-06,2025-07-03,Closed,27,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,38750.73,31201.27,0,4,2,10
+TKT-00390,ORD-00897,ACC-085,SKU-PIL-01,2026-01-23,2026-01-30,Closed,7,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,1912.96,1587.26,0,0,5,2
+TKT-00391,ORD-00899,ACC-126,SKU-ALM-01,2025-07-28,2025-08-24,Closed,27,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,26258.79,9215.31,0,3,4,9
+TKT-00392,ORD-00902,ACC-182,SKU-BNK-02,2025-08-10,2025-08-23,Closed,13,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,91309.95,56910.81,0,0,4,3
+TKT-00393,ORD-00905,ACC-037,SKU-CST-01,2024-07-21,2024-08-15,Closed,25,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,33738.49,25944.35,0,0,2,6
+TKT-00394,ORD-00906,ACC-231,SKU-CST-02,2025-09-28,2025-10-07,Closed,9,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,85362.36,64691.40,0,0,5,2
+TKT-00395,ORD-00907,ACC-117,SKU-BNK-02,2024-05-07,2024-05-16,Closed,9,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,1112.82,611.86,0,0,5,2
+TKT-00396,ORD-00908,ACC-063,SKU-ALM-02,2024-02-22,2024-03-13,Closed,20,30,Met,Documentation / Warranty Letter Delay,Low,Accounts & Compliance,10771.33,4009.67,0,1,3,6
+TKT-00397,ORD-00910,ACC-115,SKU-ALM-03,2024-02-21,2024-02-29,Closed,8,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,2387.06,1306.82,0,0,5,2
+TKT-00398,ORD-00912,ACC-037,SKU-STR-02,2025-09-08,2025-09-23,Closed,15,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,18002.93,6526.83,0,2,4,6
+TKT-00399,ORD-00913,ACC-241,SKU-ALM-03,2025-05-12,2025-05-22,Closed,10,30,Met,Documentation / Warranty Letter Delay,Low,Accounts & Compliance,13262.08,9539.72,0,0,4,3
+TKT-00400,ORD-00914,ACC-139,SKU-HSP-03,2024-11-05,2024-12-05,Closed,30,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,110617.64,53999.19,0,4,4,11
+TKT-00401,ORD-00917,ACC-098,SKU-HSP-03,2024-06-27,2024-07-06,Closed,9,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,51387.15,23116.09,0,0,4,2
+TKT-00402,ORD-00919,ACC-218,SKU-COT-02,2025-01-21,2025-02-22,Closed,32,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,69548.97,53372.50,0,2,2,10
+TKT-00403,ORD-00920,ACC-151,SKU-BNK-02,2024-09-13,2024-10-05,Closed,22,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,3750.70,1310.52,0,0,3,5
+TKT-00404,ORD-00921,ACC-060,SKU-CST-01,2025-05-24,2025-06-11,Closed,18,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,2929.00,1697.16,0,2,4,6
+TKT-00405,ORD-00922,ACC-092,SKU-BNK-02,2025-09-29,2025-10-28,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,42564.11,35932.81,0,3,3,10
+TKT-00406,ORD-00923,ACC-154,SKU-STR-01,2025-08-22,2025-08-28,Closed,6,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,34227.93,11527.27,0,0,4,2
+TKT-00407,ORD-00924,ACC-241,SKU-MAT-01,2024-03-21,2024-04-18,Closed,28,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,2566.34,1929.90,0,4,2,11
+TKT-00408,ORD-00926,ACC-057,SKU-MAT-03,2025-04-13,2025-05-04,Closed,21,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,7582.07,5807.93,0,2,4,7
+TKT-00409,ORD-00927,ACC-130,SKU-ALM-02,2025-10-24,2025-10-30,Closed,6,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,11464.43,5759.29,0,0,5,2
+TKT-00410,ORD-00928,ACC-108,SKU-BNK-02,2024-02-16,2024-02-21,Closed,5,30,Met,Documentation / Warranty Letter Delay,Low,Accounts & Compliance,63941.80,17238.99,0,0,5,2
+TKT-00411,ORD-00930,ACC-200,SKU-BNK-03,2024-07-17,2024-08-11,Closed,25,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,126911.63,55378.11,0,1,3,7
+TKT-00412,ORD-00935,ACC-058,SKU-STR-02,2024-09-29,2024-10-02,Closed,3,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,4727.92,1509.58,1,0,5,1
+TKT-00413,ORD-00938,ACC-104,SKU-BNK-03,2025-10-25,2025-11-09,Closed,15,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,63739.76,26212.25,0,1,4,5
+TKT-00414,ORD-00939,ACC-234,SKU-BNK-01,2024-09-25,2024-10-31,Closed,36,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,77182.11,23452.29,0,3,2,11
+TKT-00415,ORD-00942,ACC-192,SKU-BNK-01,2025-02-21,2025-03-12,Closed,19,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,39778.35,28919.40,0,1,3,6
+TKT-00416,ORD-00945,ACC-239,SKU-ALM-01,2025-05-27,2025-06-15,Closed,19,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,1336.42,879.05,0,0,4,5
+TKT-00417,ORD-00947,ACC-003,SKU-HSP-03,2024-03-05,2024-03-19,Closed,14,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,204394.31,94189.40,0,0,3,4
+TKT-00418,ORD-00948,ACC-082,SKU-ALM-03,2025-08-05,2025-08-31,Closed,26,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,15756.34,6658.90,0,4,3,10
+TKT-00419,ORD-00949,ACC-136,SKU-CST-01,2025-07-15,2025-08-09,Closed,25,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,12900.45,8964.83,0,1,2,7
+TKT-00420,ORD-00950,ACC-218,SKU-BNK-02,2024-06-13,2024-07-15,Closed,32,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,216190.44,122654.73,0,2,1,10
+TKT-00421,ORD-00951,ACC-213,SKU-COT-02,2024-10-14,2024-11-06,Closed,23,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,9931.99,2880.97,0,2,3,8
+TKT-00422,ORD-00952,ACC-186,SKU-MAT-01,2024-09-09,2024-09-13,Closed,4,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,2999.53,2273.04,1,0,4,1
+TKT-00423,ORD-00955,ACC-126,SKU-HSP-03,2025-06-21,2025-07-01,Closed,10,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,210964.22,93969.82,0,0,4,3
+TKT-00424,ORD-00956,ACC-082,SKU-MAT-01,2024-08-17,2024-09-27,Closed,41,30,Breached,Weld Joint / Stability Defect,Critical,Factory Quality Control,20027.54,5488.44,0,3,3,13
+TKT-00425,ORD-00957,ACC-143,SKU-ALM-03,2024-11-11,2024-11-23,Closed,12,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,11943.08,3474.06,0,0,5,3
+TKT-00426,ORD-00958,ACC-055,SKU-HSP-03,2025-11-06,2025-11-24,Closed,18,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,21364.34,11484.13,0,1,4,5
+TKT-00427,ORD-00960,ACC-221,SKU-MAT-02,2025-09-17,2025-10-02,Closed,15,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,1045.16,451.48,0,1,4,5
+TKT-00428,ORD-00964,ACC-202,SKU-BNK-03,2026-01-25,,Open,1,30,Within SLA,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,2747.18,0,1,0,,1
+TKT-00429,ORD-00965,ACC-015,SKU-HSP-01,2025-07-29,2025-08-06,Closed,8,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,33145.19,9699.44,0,0,4,2
+TKT-00430,ORD-00966,ACC-092,SKU-MAT-01,2025-10-01,2025-10-20,Closed,19,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,977.10,714.04,0,1,4,6
+TKT-00431,ORD-00968,ACC-126,SKU-PIL-01,2024-06-20,2024-07-04,Closed,14,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,3419.22,2852.32,0,0,3,4
+TKT-00432,ORD-00969,ACC-013,SKU-BNK-01,2024-03-02,2024-03-15,Closed,13,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,12596.01,8994.51,0,0,4,3
+TKT-00433,ORD-00970,ACC-248,SKU-ALM-03,2024-07-18,2024-08-08,Closed,21,30,Met,Incorrect Size / Finish Dispatched,Low,Dispatch & Assembly,1065.88,778.79,0,0,3,5
+TKT-00434,ORD-00971,ACC-211,SKU-COT-02,2025-07-19,2025-07-30,Closed,11,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,9770.85,4825.48,0,0,5,3
+TKT-00435,ORD-00972,ACC-233,SKU-ALM-03,2025-06-06,2025-06-22,Closed,16,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,44090.87,18573.58,0,2,4,6
+TKT-00436,ORD-00973,ACC-228,SKU-BNK-03,2024-04-02,2024-04-15,Closed,13,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,11208.03,5741.21,0,0,4,3
+TKT-00437,ORD-00976,ACC-166,SKU-MAT-02,2025-02-24,2025-03-25,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,7425.27,2288.88,0,3,3,10
+TKT-00438,ORD-00979,ACC-151,SKU-BNK-03,2025-08-22,2025-09-07,Closed,16,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,10127.48,4578.44,0,0,4,4
+TKT-00439,ORD-00982,ACC-094,SKU-STR-02,2025-10-27,2025-11-24,Closed,28,30,Met,Incorrect Size / Finish Dispatched,Low,Dispatch & Assembly,12050.74,7424.70,0,4,4,11
+TKT-00440,ORD-00987,ACC-141,SKU-HSP-02,2024-09-15,2024-09-27,Closed,12,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,247745.05,94977.17,0,0,5,3
+TKT-00441,ORD-00988,ACC-187,SKU-PIL-01,2024-03-03,2024-03-26,Closed,23,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,318.32,252.85,0,1,4,7
+TKT-00442,ORD-00991,ACC-093,SKU-BNK-01,2024-05-14,2024-06-12,Closed,29,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,12895.36,8271.96,0,4,3,11
+TKT-00443,ORD-00992,ACC-195,SKU-ALM-01,2025-07-22,2025-08-13,Closed,22,30,Met,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,25246.10,13171.60,0,1,3,6
+TKT-00444,ORD-00993,ACC-186,SKU-BNK-02,2024-09-14,2024-09-27,Closed,13,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,5778.38,3994.10,0,0,3,3
+TKT-00445,ORD-00996,ACC-129,SKU-PIL-01,2024-07-12,2024-07-22,Closed,10,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,339.36,127.79,0,0,5,3
+TKT-00446,ORD-00997,ACC-157,SKU-MAT-01,2024-08-08,2024-09-03,Closed,26,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,70218.03,48631.55,0,3,2,9
+TKT-00447,ORD-00998,ACC-114,SKU-BNK-03,2024-08-19,2024-08-31,Closed,12,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,18770.41,7228.77,0,0,4,3
+TKT-00448,ORD-00999,ACC-103,SKU-ALM-03,2025-04-20,2025-05-26,Closed,36,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,36387.86,25340.86,0,2,1,10
+TKT-00449,ORD-01004,ACC-056,SKU-ALM-01,2024-08-14,2024-09-01,Closed,18,30,Met,Delayed Delivery Beyond Promised Date,Medium,Operations Planning,6937.00,5283.46,0,2,4,6
+TKT-00450,ORD-01006,ACC-106,SKU-BNK-01,2024-10-14,2024-11-18,Closed,35,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,147117.36,94105.00,0,3,2,11
+TKT-00451,ORD-01007,ACC-071,SKU-CST-01,2024-09-20,2024-10-27,Closed,37,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,30848.72,9764.29,0,3,1,12
+TKT-00452,ORD-01009,ACC-026,SKU-COT-02,2024-08-21,2024-09-10,Closed,20,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,50442.82,34676.15,0,1,4,6
+TKT-00453,ORD-01011,ACC-111,SKU-PIL-01,2024-03-26,2024-03-31,Closed,5,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,380.63,261.05,0,0,4,2
+TKT-00454,ORD-01013,ACC-160,SKU-MAT-02,2025-03-30,2025-04-19,Closed,20,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,1650.13,538.49,0,1,3,6
+TKT-00455,ORD-01014,ACC-008,SKU-HSP-01,2025-12-24,2026-01-14,Closed,21,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,1493.42,576.21,0,2,4,7
+TKT-00456,ORD-01016,ACC-115,SKU-MAT-01,2024-05-18,2024-05-24,Closed,6,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,916.93,260.96,0,0,5,2
+TKT-00457,ORD-01017,ACC-009,SKU-PIL-01,2025-06-27,2025-07-04,Closed,7,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,1756.65,659.79,0,0,5,2
+TKT-00458,ORD-01018,ACC-010,SKU-ALM-01,2025-05-02,2025-05-13,Closed,11,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,19975.74,9394.03,0,0,4,3
+TKT-00459,ORD-01020,ACC-095,SKU-STR-01,2024-07-07,2024-08-09,Closed,33,30,Breached,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,9155.38,4223.23,0,3,1,11
+TKT-00460,ORD-01028,ACC-224,SKU-HSP-02,2024-02-18,2024-03-08,Closed,19,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,15704.46,11409.37,0,0,4,5
+TKT-00461,ORD-01030,ACC-064,SKU-BNK-02,2024-09-15,2024-10-06,Closed,21,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,11898.69,7018.54,0,0,4,5
+TKT-00462,ORD-01034,ACC-126,SKU-HSP-03,2025-10-28,2025-11-04,Closed,7,30,Met,Incorrect Size / Finish Dispatched,Low,Dispatch & Assembly,45663.33,20381.01,0,0,5,2
+TKT-00463,ORD-01038,ACC-214,SKU-MAT-02,2024-12-09,2024-12-19,Closed,10,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,3486.95,2425.33,0,0,5,3
+TKT-00464,ORD-01040,ACC-242,SKU-PIL-01,2024-11-23,2024-12-14,Closed,21,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,1863.03,486.08,0,0,3,5
+TKT-00465,ORD-01042,ACC-202,SKU-COT-01,2025-08-13,2025-08-21,Closed,8,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,859.35,616.23,0,0,5,2
+TKT-00466,ORD-01045,ACC-218,SKU-BNK-01,2024-11-07,2024-11-25,Closed,18,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,22549.27,12806.76,0,0,4,4
+TKT-00467,ORD-01046,ACC-097,SKU-COT-02,2025-03-09,2025-03-22,Closed,13,30,Met,Delayed Delivery Beyond Promised Date,Low,Operations Planning,863.70,271.94,0,0,4,3
+TKT-00468,ORD-01049,ACC-216,SKU-BNK-02,2024-07-15,2024-07-27,Closed,12,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,25309.20,11137.95,0,0,4,3
+TKT-00469,ORD-01051,ACC-087,SKU-COT-02,2025-06-11,2025-06-30,Closed,19,30,Met,Weld Joint / Stability Defect,High,Factory Quality Control,14893.28,12388.30,0,2,3,7
+TKT-00470,ORD-01052,ACC-202,SKU-COT-01,2025-05-18,2025-06-13,Closed,26,30,Met,Resold Mattress Quality / Sizing Issue,Medium,Vendor Relations,574.54,321.27,0,2,4,8
+TKT-00471,ORD-01053,ACC-215,SKU-STR-01,2024-07-16,2024-08-14,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,146639.09,97875.79,0,3,3,10
+TKT-00472,ORD-01059,ACC-008,SKU-HSP-03,2025-04-02,2025-04-24,Closed,22,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,3670.93,2202.90,0,2,4,7
+TKT-00473,ORD-01062,ACC-245,SKU-BNK-02,2024-07-28,2024-08-20,Closed,23,30,Met,Documentation / Warranty Letter Delay,High,Accounts & Compliance,1872.39,1306.12,0,2,3,8
+TKT-00474,ORD-01063,ACC-002,SKU-ALM-03,2025-03-06,2025-04-13,Closed,38,30,Breached,Invoice / GST Amount Discrepancy,High,Billing & Finance,2239.65,871.73,0,3,2,12
+TKT-00475,ORD-01065,ACC-210,SKU-COT-02,2025-10-08,2025-10-14,Closed,6,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,14163.26,4549.13,0,0,5,2
+TKT-00476,ORD-01066,ACC-082,SKU-CST-02,2024-09-02,2024-09-17,Closed,15,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,59969.34,28681.03,0,0,4,4
+TKT-00477,ORD-01067,ACC-028,SKU-BNK-01,2025-09-16,2025-10-02,Closed,16,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,23207.44,19329.55,0,1,4,5
+TKT-00478,ORD-01069,ACC-087,SKU-COT-02,2025-08-09,2025-08-24,Closed,15,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,3644.47,1273.67,0,1,4,5
+TKT-00479,ORD-01070,ACC-119,SKU-PIL-01,2025-05-08,2025-05-29,Closed,21,30,Met,Resold Mattress Quality / Sizing Issue,Low,Vendor Relations,618.46,370.29,0,1,3,6
+TKT-00480,ORD-01071,ACC-097,SKU-BNK-03,2024-09-03,2024-09-20,Closed,17,30,Met,Weld Joint / Stability Defect,High,Factory Quality Control,7301.60,3347.45,0,0,3,4
+TKT-00481,ORD-01073,ACC-208,SKU-ALM-03,2024-10-08,2024-10-25,Closed,17,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,26381.65,13639.22,0,2,4,6
+TKT-00482,ORD-01074,ACC-163,SKU-PIL-01,2024-05-11,2024-06-06,Closed,26,30,Met,Weld Joint / Stability Defect,Critical,Factory Quality Control,1769.38,523.13,0,4,4,10
+TKT-00483,ORD-01076,ACC-075,SKU-HSP-03,2025-07-12,2025-07-29,Closed,17,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,15114.75,5533.68,0,2,3,6
+TKT-00484,ORD-01079,ACC-102,SKU-ALM-01,2024-10-07,2024-10-18,Closed,11,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,19448.85,13051.31,0,0,5,3
+TKT-00485,ORD-01080,ACC-031,SKU-ALM-01,2025-08-05,2025-08-31,Closed,26,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,54473.78,16660.56,0,2,4,8
+TKT-00486,ORD-01081,ACC-126,SKU-HSP-01,2025-11-22,2025-12-10,Closed,18,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,15054.16,11615.33,0,0,3,4
+TKT-00487,ORD-01082,ACC-185,SKU-MAT-01,2025-10-01,2025-10-06,Closed,5,30,Met,Resold Mattress Quality / Sizing Issue,High,Vendor Relations,1611.38,782.50,0,0,5,2
+TKT-00488,ORD-01084,ACC-013,SKU-BNK-02,2024-09-21,2024-10-06,Closed,15,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,32048.95,20052.98,0,0,4,4
+TKT-00489,ORD-01086,ACC-210,SKU-ALM-03,2025-09-07,2025-10-08,Closed,31,30,Breached,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,96371.92,70732.17,0,2,1,9
+TKT-00490,ORD-01088,ACC-227,SKU-BNK-02,2025-06-21,2025-06-25,Closed,4,30,Met,Incorrect Size / Finish Dispatched,Medium,Dispatch & Assembly,1767.10,894.01,1,0,4,1
+TKT-00491,ORD-01089,ACC-002,SKU-COT-02,2025-01-12,2025-01-24,Closed,12,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,1611.99,794.23,0,0,4,3
+TKT-00492,ORD-01091,ACC-064,SKU-ALM-03,2024-08-03,2024-08-14,Closed,11,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,10286.21,4192.84,0,0,4,3
+TKT-00493,ORD-01092,ACC-248,SKU-COT-01,2024-11-09,2024-11-18,Closed,9,30,Met,Powder Coat Scratches / Transit Damage,High,Finishing & Logistics,2179.14,863.82,0,0,5,2
+TKT-00494,ORD-01093,ACC-139,SKU-ALM-01,2025-03-31,2025-04-26,Closed,26,30,Met,Invoice / GST Amount Discrepancy,Medium,Billing & Finance,129852.41,51008.49,0,4,3,10
+TKT-00495,ORD-01094,ACC-047,SKU-PIL-01,2025-12-29,,Open,6,30,Within SLA,Powder Coat Scratches / Transit Damage,Medium,Finishing & Logistics,733.16,0,0,0,,2
+TKT-00496,ORD-01097,ACC-120,SKU-COT-04,2025-08-16,2025-09-14,Closed,29,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,12239.90,7620.92,0,4,2,11
+TKT-00497,ORD-01099,ACC-131,SKU-MAT-02,2024-04-22,2024-05-01,Closed,9,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,5803.54,4661.26,0,0,4,2
+TKT-00498,ORD-01103,ACC-014,SKU-HSP-02,2025-06-10,2025-07-14,Closed,34,30,Breached,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,97205.59,29082.75,0,3,2,11
+TKT-00499,ORD-01104,ACC-017,SKU-BNK-03,2024-05-11,2024-05-18,Closed,7,30,Met,Missing Hardware / Assembly Parts,Low,Dispatch & Assembly,25987.61,7196.21,0,0,5,2
+TKT-00500,ORD-01105,ACC-007,SKU-MAT-03,2024-09-15,2024-09-27,Closed,12,30,Met,Invoice / GST Amount Discrepancy,High,Billing & Finance,45845.29,13271.24,0,0,4,3
+TKT-00501,ORD-01106,ACC-146,SKU-CST-02,2025-07-17,2025-07-28,Closed,11,30,Met,Missing Hardware / Assembly Parts,Medium,Dispatch & Assembly,2081.96,655.46,0,0,5,3
+TKT-00502,ORD-01107,ACC-110,SKU-STR-01,2024-08-04,2024-08-23,Closed,19,30,Met,Missing Hardware / Assembly Parts,High,Dispatch & Assembly,21550.69,5526.61,0,0,4,5
+TKT-00503,ORD-01108,ACC-172,SKU-COT-02,2024-09-10,2024-10-09,Closed,29,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,65578.76,26173.52,0,4,4,11
+TKT-00504,ORD-01110,ACC-204,SKU-COT-02,2024-09-04,2024-09-25,Closed,21,30,Met,Powder Coat Scratches / Transit Damage,Critical,Finishing & Logistics,25127.47,9981.34,0,2,4,7
