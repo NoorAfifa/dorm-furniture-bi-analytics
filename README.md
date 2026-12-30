@@ -1,7 +1,7 @@
 # DORM FURNITURE — Manufacturing, Supply Chain & BI Analytics
 
 > **Real Business Context vs. Simulated Data Disclaimer:**  
-> This project is modeled on **[dormfurniture.in](https://dormfurniture.in)** — a real Bengaluru-based iron & steel furniture manufacturer (**2026 portfolio project**, own factory covering cutting, welding, grinding, assembly, painting, powder coating, and drilling).  
+> This project is modeled on **[dormfurniture.in](https://dormfurniture.in)** — a real Bengaluru-based iron & steel furniture manufacturer (brand launched online in **2026**, own factory covering cutting, welding, grinding, assembly, painting, powder coating, and drilling).  
 > Because private customer lists, wholesale pricing, and financial records are confidential, all **customer names, order volumes, prices, costs, steel indices, and SLA claim rows** in `data/` are **100% synthetically simulated** for analytics portfolio demonstration. Never treat simulated figures as actual DORM FURNITURE financials.
 
 ## 1. Real Business Context ([dormfurniture.in](https://dormfurniture.in))
